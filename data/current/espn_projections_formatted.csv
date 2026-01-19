@@ -1,0 +1,873 @@
+name,team,position,year_type,gp,min,pts,reb,ast,stl,blk,to,ato,fg3m,fg_pct,ft_pct
+Victor Wembanyama,Spurs,C,Last Season (2024-25),46,33.2,24.3,11,3.7,1.1,3.8,3.2,1.13,3.1,0.476,0.836
+Victor Wembanyama,Spurs,C,Projection (2025-26),71,33.9,24.7,11.5,3.9,1.2,4,3.5,1.11,2.9,0.473,0.823
+Nikola Jokic,Nuggets,C,Last Season (2024-25),70,36.8,29.6,12.7,10.2,1.8,0.6,3.3,3.11,2,0.576,0.8
+Nikola Jokic,Nuggets,C,Projection (2025-26),74,36.4,29,12.7,10.1,1.7,0.7,3.3,3.06,1.8,0.579,0.803
+Shai Gilgeous-Alexander,Thunder,PG,Last Season (2024-25),76,34.2,32.7,5,6.4,1.7,1,2.4,2.66,2.1,0.519,0.898
+Shai Gilgeous-Alexander,Thunder,PG,Projection (2025-26),76,35.1,33.2,5.2,6.5,1.8,1,2.5,2.6,2.1,0.52,0.896
+Luka Doncic,Lakers,PG,Last Season (2024-25),50,35.3,28.2,8.2,7.7,1.8,0.4,3.6,2.14,3.5,0.45,0.782
+Luka Doncic,Lakers,PG,Projection (2025-26),72,36,30.1,8.5,8.2,1.6,0.5,3.7,2.22,3.6,0.466,0.777
+James Harden,Clippers,SG,Last Season (2024-25),79,35.3,22.8,5.8,8.7,1.5,0.7,4.3,2.01,3,0.41,0.874
+James Harden,Clippers,SG,Projection (2025-26),76,35,22.3,5.7,8.7,1.5,0.7,4.2,2.07,2.9,0.412,0.874
+Anthony Edwards,Timberwolves,SF,Last Season (2024-25),79,36.3,27.6,5.7,4.5,1.2,0.6,3.2,1.44,4.1,0.447,0.837
+Anthony Edwards,Timberwolves,SF,Projection (2025-26),79,36.9,27.8,5.8,4.7,1.2,0.7,3.2,1.47,3.9,0.449,0.832
+Trae Young,Hawks,PG,Last Season (2024-25),76,36,24.2,3.1,11.6,1.2,0.2,4.7,2.48,2.9,0.411,0.875
+Trae Young,Hawks,PG,Projection (2025-26),75,36.1,24.7,3.1,11.4,1.2,0.2,4.6,2.48,2.8,0.415,0.875
+Cade Cunningham,Pistons,SG,Last Season (2024-25),70,35,26.1,6.1,9.1,1,0.8,4.4,2.06,2.1,0.469,0.846
+Cade Cunningham,Pistons,SG,Projection (2025-26),72,36.2,26.5,6,9.2,1,0.7,4.4,2.09,2.2,0.466,0.848
+Giannis Antetokounmpo,Bucks,C,Last Season (2024-25),67,34.2,30.4,11.9,6.5,0.9,1.2,3.1,2.1,0.2,0.601,0.617
+Giannis Antetokounmpo,Bucks,C,Projection (2025-26),71,35.1,31.5,12.2,7.8,1,1.1,3.5,2.22,0.4,0.592,0.635
+Stephen Curry,Warriors,PG,Last Season (2024-25),70,32.1,24.5,4.4,6,1.1,0.4,2.9,2.11,4.4,0.448,0.933
+Stephen Curry,Warriors,PG,Projection (2025-26),72,32.4,25.1,4.5,5.8,1,0.4,2.9,2,4.6,0.451,0.929
+Anthony Davis,Mavericks,PF,Last Season (2024-25),51,33.4,24.7,11.6,3.5,1.2,2.2,2.2,1.6,0.7,0.516,0.775
+Anthony Davis,Mavericks,PF,Projection (2025-26),64,35.7,27.8,12.5,3.7,1.2,2.3,2.3,1.61,0.7,0.529,0.785
+Josh Giddey,Bulls,SF,Last Season (2024-25),70,30.2,14.6,8.1,7.2,1.2,0.6,2.9,2.49,1.5,0.465,0.781
+Josh Giddey,Bulls,SF,Projection (2025-26),74,34.8,17.1,8.8,8.3,1.2,0.7,3.2,2.59,1.6,0.469,0.781
+Karl-Anthony Towns,Knicks,PF,Last Season (2024-25),72,35,24.4,12.8,3.1,1,0.7,2.7,1.16,2,0.526,0.829
+Karl-Anthony Towns,Knicks,PF,Projection (2025-26),74,34.7,24.2,12.3,3.1,1,0.7,2.7,1.15,2,0.524,0.833
+Amen Thompson,Rockets,PF,Last Season (2024-25),69,32.2,14.1,8.2,3.8,1.4,1.3,2,1.92,0.4,0.557,0.684
+Amen Thompson,Rockets,PF,Projection (2025-26),74,32.5,17.4,9.6,5,1.7,1.4,2,2.5,0.4,0.554,0.685
+Tyrese Maxey,76ers,SG,Last Season (2024-25),52,37.8,26.3,3.3,6.1,1.8,0.4,2.4,2.56,3.1,0.437,0.879
+Tyrese Maxey,76ers,SG,Projection (2025-26),71,37.5,26,3.4,6,1.6,0.4,2.2,2.73,3.1,0.441,0.877
+LaMelo Ball,Hornets,PG,Last Season (2024-25),47,32,25.2,4.9,7.4,1.1,0.3,3.6,2.07,3.8,0.405,0.843
+LaMelo Ball,Hornets,PG,Projection (2025-26),64,34.3,26.7,5.3,7.9,1.3,0.3,3.8,2.08,4,0.406,0.844
+Devin Booker,Suns,SG,Last Season (2024-25),75,37.3,25.6,4.1,7.1,0.9,0.2,2.9,2.4,2.4,0.461,0.894
+Devin Booker,Suns,SG,Projection (2025-26),74,37.2,28,4.2,7,0.9,0.3,2.9,2.41,2.4,0.468,0.891
+Derrick White,Celtics,PG,Last Season (2024-25),76,33.8,16.4,4.5,4.8,0.9,1.1,1.7,2.76,3.5,0.442,0.839
+Derrick White,Celtics,PG,Projection (2025-26),73,34.5,16.5,4.5,5,1,1.1,1.7,2.94,3.3,0.447,0.851
+LeBron James,Lakers,PF,Last Season (2024-25),70,35,24.4,7.8,8.2,1,0.6,3.7,2.21,2.1,0.513,0.782
+LeBron James,Lakers,PF,Projection (2025-26),69,35.1,24.9,7.7,8.2,1,0.6,3.6,2.28,2.1,0.517,0.774
+Domantas Sabonis,Kings,PF,Last Season (2024-25),70,34.7,19.1,13.9,6,0.7,0.4,2.9,2.09,0.9,0.59,0.754
+Domantas Sabonis,Kings,PF,Projection (2025-26),75,34.9,19.1,13.7,6.7,0.7,0.4,3,2.24,0.7,0.593,0.74
+Myles Turner,Bucks,C,Last Season (2024-25),72,30.2,15.6,6.5,1.5,0.8,2,1.7,0.9,2.2,0.481,0.773
+Myles Turner,Bucks,C,Projection (2025-26),74,31.8,17.3,7.2,1.6,0.7,2.2,1.8,0.89,2.1,0.496,0.772
+Donovan Mitchell,Cavaliers,PG,Last Season (2024-25),71,31.4,24,4.5,5,1.3,0.2,2.1,2.38,3.3,0.443,0.823
+Donovan Mitchell,Cavaliers,PG,Projection (2025-26),74,31.3,23.9,4.4,4.9,1.4,0.3,2.1,2.34,3.2,0.449,0.832
+Jalen Williams,Thunder,C,Last Season (2024-25),69,32.4,21.6,5.3,5.1,1.6,0.7,2.2,2.37,1.8,0.484,0.789
+Jalen Williams,Thunder,C,Projection (2025-26),74,33.8,22,5.4,5.2,1.6,0.7,2.2,2.36,1.8,0.49,0.792
+Chet Holmgren,Thunder,PF,Last Season (2024-25),32,27.4,15,8,2,0.7,2.2,1.8,1.13,1.4,0.49,0.754
+Chet Holmgren,Thunder,PF,Projection (2025-26),68,31,17,8.9,2.3,0.8,2.5,1.9,1.21,1.6,0.499,0.763
+Jaylen Brown,Celtics,SG,Last Season (2024-25),63,34.3,22.2,5.8,4.5,1.2,0.3,2.6,1.77,1.8,0.463,0.764
+Jaylen Brown,Celtics,SG,Projection (2025-26),73,36.7,27.3,6.2,4.2,1.3,0.5,2.7,1.56,2.4,0.485,0.735
+Pascal Siakam,Pacers,PF,Last Season (2024-25),78,32.7,20.2,6.9,3.4,0.9,0.5,1.4,2.41,1.6,0.519,0.734
+Pascal Siakam,Pacers,PF,Projection (2025-26),78,35.7,23.1,8.5,4.7,0.9,0.5,1.7,2.76,1.7,0.497,0.739
+Dyson Daniels,Hawks,PG,Last Season (2024-25),76,33.9,14.1,5.9,4.4,3,0.7,2,2.15,1.1,0.493,0.593
+Dyson Daniels,Hawks,PG,Projection (2025-26),71,33.9,13.7,5.9,4.4,2.9,0.7,2,2.2,1,0.49,0.594
+Bam Adebayo,Heat,PF,Last Season (2024-25),78,34.3,18.1,9.6,4.3,1.3,0.7,2.1,2.09,1,0.485,0.765
+Bam Adebayo,Heat,PF,Projection (2025-26),77,35.2,18.8,9.9,4.3,1.3,0.7,2.2,1.96,0.9,0.491,0.764
+Scottie Barnes,Raptors,PF,Last Season (2024-25),65,32.9,19.3,7.7,5.8,1.4,1,2.8,2.04,1.2,0.446,0.755
+Scottie Barnes,Raptors,PF,Projection (2025-26),72,33.3,18.8,7.6,5.7,1.4,1,2.7,2.11,1.2,0.449,0.757
+Nikola Vucevic,Bulls,C,Last Season (2024-25),73,31.2,18.5,10.1,3.5,0.8,0.7,1.6,2.15,1.8,0.53,0.805
+Nikola Vucevic,Bulls,C,Projection (2025-26),77,32.8,18.7,10.5,3.5,0.8,0.7,1.7,2.06,1.6,0.519,0.812
+Kevin Durant,Rockets,PF,Last Season (2024-25),62,36.6,26.6,6,4.2,0.8,1.2,3.1,1.38,2.6,0.527,0.839
+Kevin Durant,Rockets,PF,Projection (2025-26),68,34.2,24.9,5.8,4.2,0.8,1.2,2.9,1.45,2.3,0.527,0.847
+Desmond Bane,Magic,SF,Last Season (2024-25),69,31.9,19.2,6.1,5.3,1.2,0.4,2.4,2.18,2.4,0.484,0.894
+Desmond Bane,Magic,SF,Projection (2025-26),71,33.5,20.4,6.2,5.5,1.2,0.4,2.6,2.11,2.5,0.482,0.891
+De'Aaron Fox,Spurs,PG,Last Season (2024-25),62,36.2,23.5,4.8,6.3,1.5,0.4,2.8,2.25,1.9,0.463,0.827
+De'Aaron Fox,Spurs,PG,Projection (2025-26),72,34.5,23.6,4.5,5.9,1.5,0.4,2.6,2.27,2,0.469,0.802
+Evan Mobley,Cavaliers,C,Last Season (2024-25),71,30.6,18.5,9.3,3.2,0.9,1.6,2,1.56,1.2,0.557,0.725
+Evan Mobley,Cavaliers,C,Projection (2025-26),72,31,18,9.3,3.1,0.9,1.6,2,1.55,1.1,0.558,0.719
+Cooper Flagg,Mavericks,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Cooper Flagg,Mavericks,PF,Projection (2025-26),75,33.2,19.5,6.3,4.3,1.1,1.4,2.8,1.54,0.7,0.481,0.845
+Jamal Murray,Nuggets,PG,Last Season (2024-25),67,36.1,21.4,3.9,6,1.4,0.5,2.1,2.92,2.3,0.474,0.886
+Jamal Murray,Nuggets,PG,Projection (2025-26),68,35.7,23.3,4,6.1,1.3,0.5,2.1,2.9,2.6,0.472,0.88
+Jalen Green,Suns,SG,Last Season (2024-25),82,32.9,21,4.6,3.4,0.9,0.3,2.5,1.39,2.9,0.423,0.813
+Jalen Green,Suns,SG,Projection (2025-26),81,35.2,22.3,5,3.7,0.9,0.3,2.6,1.42,2.9,0.422,0.807
+Jordan Poole,Pelicans,PG,Last Season (2024-25),68,29.5,20.5,3,4.5,1.3,0.4,3,1.49,3.5,0.433,0.883
+Jordan Poole,Pelicans,PG,Projection (2025-26),76,32.2,21.4,3,4.8,1.1,0.3,3.1,1.55,3.1,0.428,0.874
+Alperen Sengun,Rockets,C,Last Season (2024-25),76,31.6,19.1,10.3,4.9,1.1,0.8,2.6,1.92,0.3,0.496,0.692
+Alperen Sengun,Rockets,C,Projection (2025-26),76,32.5,19.6,10.5,5,1.1,0.8,2.6,1.92,0.3,0.502,0.693
+Josh Hart,Knicks,SG,Last Season (2024-25),77,37.6,13.6,9.6,5.9,1.5,0.4,2.1,2.87,1.1,0.525,0.776
+Josh Hart,Knicks,SG,Projection (2025-26),75,36.9,13,9.4,5.6,1.5,0.3,2,2.8,1.1,0.516,0.771
+Jalen Johnson,Hawks,PF,Last Season (2024-25),36,35.7,18.9,10,5,1.6,1,2.9,1.71,1.2,0.5,0.746
+Jalen Johnson,Hawks,PF,Projection (2025-26),66,35.2,18,9.7,4.6,1.5,1,2.6,1.77,1.2,0.501,0.734
+Joel Embiid,76ers,C,Last Season (2024-25),19,30.2,23.8,8.2,4.5,0.7,0.9,3.3,1.37,1.2,0.444,0.882
+Joel Embiid,76ers,C,Projection (2025-26),56,31.9,27.8,9.1,4.6,0.9,1.3,3.4,1.36,1.2,0.489,0.875
+Alex Sarr,Wizards,C,Last Season (2024-25),67,27.1,13,6.5,2.4,0.7,1.5,1.7,1.41,1.6,0.394,0.679
+Alex Sarr,Wizards,C,Projection (2025-26),72,32.6,15.7,7.8,2.9,0.8,1.8,2,1.45,1.9,0.394,0.681
+Ja Morant,Grizzlies,PG,Last Season (2024-25),50,30.3,23.2,4.1,7.3,1.2,0.2,3.7,1.97,1.8,0.454,0.824
+Ja Morant,Grizzlies,PG,Projection (2025-26),67,33.2,26.1,5.1,8.1,1.2,0.3,3.8,2.13,1.8,0.459,0.79
+Paolo Banchero,Magic,SF,Last Season (2024-25),46,34.4,25.9,7.5,4.8,0.8,0.6,3,1.61,1.9,0.452,0.727
+Paolo Banchero,Magic,SF,Projection (2025-26),72,35.5,24.8,8.1,5.1,0.9,0.6,3.1,1.65,1.7,0.452,0.728
+Jalen Brunson,Knicks,PG,Last Season (2024-25),65,35.4,26,2.9,7.3,0.9,0.1,2.5,2.9,2.3,0.488,0.821
+Jalen Brunson,Knicks,PG,Projection (2025-26),72,35.4,26.3,3,7.2,0.9,0.1,2.5,2.88,2.4,0.487,0.824
+Trey Murphy III,Pelicans,SG,Last Season (2024-25),53,35,21.2,5.1,3.5,1.1,0.7,1.9,1.83,3,0.454,0.887
+Trey Murphy III,Pelicans,SG,Projection (2025-26),71,34.6,20,4.9,3.2,1.1,0.7,1.7,1.88,3,0.456,0.884
+Franz Wagner,Magic,PF,Last Season (2024-25),60,33.7,24.2,5.7,4.7,1.3,0.4,2.3,2.06,1.7,0.463,0.871
+Franz Wagner,Magic,PF,Projection (2025-26),73,34.6,24,5.7,4.7,1.2,0.4,2.3,2.04,1.7,0.465,0.866
+Austin Reaves,Lakers,SF,Last Season (2024-25),73,34.9,20.2,4.5,5.8,1.1,0.3,2.4,2.38,2.7,0.46,0.877
+Austin Reaves,Lakers,SF,Projection (2025-26),75,33.8,18.6,4.3,5.5,1,0.3,2.3,2.39,2.4,0.469,0.872
+Miles Bridges,Hornets,PF,Last Season (2024-25),64,31.7,20.3,7.5,3.9,0.7,0.7,2.1,1.82,2.2,0.431,0.87
+Miles Bridges,Hornets,PF,Projection (2025-26),72,33.5,21.1,7.7,3.9,0.7,0.7,2.2,1.78,2.3,0.434,0.865
+Deni Avdija,Trail Blazers,PF,Last Season (2024-25),72,30,16.9,7.3,3.9,1,0.5,2.7,1.43,1.7,0.476,0.78
+Deni Avdija,Trail Blazers,PF,Projection (2025-26),74,34,17.6,8.2,4.2,1.1,0.5,2.9,1.45,1.8,0.472,0.774
+Walker Kessler,Jazz,C,Last Season (2024-25),58,30.1,11.1,12.2,1.7,0.6,2.4,1.5,1.13,0.1,0.662,0.52
+Walker Kessler,Jazz,C,Projection (2025-26),75,27.8,10.2,10.8,1.4,0.6,2.4,1.3,1.07,0.1,0.666,0.526
+Michael Porter Jr.,Nets,PF,Last Season (2024-25),77,33.7,18.2,7,2.1,0.6,0.5,1.4,1.59,2.5,0.504,0.768
+Michael Porter Jr.,Nets,PF,Projection (2025-26),76,35.3,19.1,7.4,2.1,0.7,0.6,1.4,1.51,2.8,0.498,0.78
+Coby White,Bulls,SG,Last Season (2024-25),74,33.1,20.4,3.7,4.5,0.9,0.2,2.4,1.86,2.9,0.453,0.902
+Coby White,Bulls,SG,Projection (2025-26),76,36.1,22.8,4.2,4.9,0.9,0.2,2.4,2.04,3.2,0.451,0.891
+Kevin Porter Jr.,Bucks,PG,Last Season (2024-25),75,19.8,10.3,3.7,3.4,1.1,0.2,1.8,1.88,0.7,0.449,0.769
+Kevin Porter Jr.,Bucks,PG,Projection (2025-26),74,31.6,16.5,5.9,5.4,1.7,0.3,2.9,1.86,1.2,0.449,0.771
+Jaren Jackson Jr.,Grizzlies,PF,Last Season (2024-25),74,29.8,22.2,5.6,2,1.2,1.5,2.1,0.97,2,0.488,0.781
+Jaren Jackson Jr.,Grizzlies,PF,Projection (2025-26),62,31.2,22.7,5.9,2,1.3,1.7,2.2,0.91,2,0.481,0.788
+OG Anunoby,Knicks,PF,Last Season (2024-25),74,36.6,18,4.8,2.2,1.5,0.9,1.4,1.61,2.3,0.476,0.81
+OG Anunoby,Knicks,PF,Projection (2025-26),71,36.4,17.7,4.8,2.2,1.5,0.9,1.4,1.58,2.3,0.477,0.806
+Mikal Bridges,Knicks,SG,Last Season (2024-25),82,37.1,17.6,3.2,3.7,0.9,0.5,1.6,2.32,2,0.5,0.814
+Mikal Bridges,Knicks,SG,Projection (2025-26),82,36.8,17.9,3.4,3.7,0.9,0.5,1.6,2.31,2.1,0.492,0.818
+Andrew Wiggins,Heat,PF,Last Season (2024-25),60,30.7,18,4.5,2.6,1,0.8,1.7,1.6,2.2,0.448,0.763
+Andrew Wiggins,Heat,PF,Projection (2025-26),74,33.6,18.9,5.1,2.7,1,0.9,1.7,1.59,2.2,0.45,0.758
+Tyler Herro,Heat,PG,Last Season (2024-25),77,35.4,23.9,5.2,5.5,0.9,0.2,2.6,2.14,3.3,0.473,0.878
+Tyler Herro,Heat,PG,Projection (2025-26),63,35.5,23.6,5.2,5.4,0.9,0.2,2.5,2.15,3.3,0.468,0.881
+Reed Sheppard,Rockets,SG,Last Season (2024-25),52,12.6,4.4,1.5,1.4,0.7,0.3,0.7,2.03,0.9,0.351,0.813
+Reed Sheppard,Rockets,SG,Projection (2025-26),70,28.4,13.1,4.3,5.4,1.6,0.7,1.6,3.38,2.3,0.413,0.827
+Zach LaVine,Kings,SF,Last Season (2024-25),74,35.3,23.3,4.3,4.2,0.8,0.2,2.8,1.49,3.2,0.511,0.825
+Zach LaVine,Kings,SF,Projection (2025-26),69,35.3,23.3,4.3,4.2,0.8,0.2,2.7,1.56,3.1,0.507,0.83
+Kristaps Porzingis,Hawks,PF,Last Season (2024-25),42,28.8,19.5,6.8,2.1,0.7,1.5,1.3,1.64,2.5,0.483,0.809
+Kristaps Porzingis,Hawks,PF,Projection (2025-26),61,29.4,20.1,7,2.1,0.8,1.6,1.4,1.51,2.3,0.489,0.823
+Draymond Green,Warriors,C,Last Season (2024-25),68,29.1,9,6.1,5.6,1.5,1,2.6,2.2,1.2,0.424,0.687
+Draymond Green,Warriors,C,Projection (2025-26),69,29.2,8.9,6.3,5.8,1.4,1,2.6,2.23,1.1,0.44,0.688
+DeMar DeRozan,Kings,PF,Last Season (2024-25),77,35.9,22.2,3.9,4.4,0.8,0.4,1.4,3.26,1.1,0.477,0.857
+DeMar DeRozan,Kings,PF,Projection (2025-26),77,36.4,22.8,4,4.7,0.9,0.5,1.5,3.12,1,0.48,0.858
+Naz Reid,Timberwolves,PF,Last Season (2024-25),80,27.6,14.2,6,2.3,0.7,0.9,1.4,1.68,2.2,0.462,0.776
+Naz Reid,Timberwolves,PF,Projection (2025-26),79,26.7,14.1,5.9,2,0.7,0.9,1.4,1.42,2.1,0.47,0.761
+Jakob Poeltl,Raptors,C,Last Season (2024-25),57,29.6,14.5,9.6,2.8,1.2,1.2,1.9,1.42,0,0.627,0.674
+Jakob Poeltl,Raptors,C,Projection (2025-26),72,28.9,13.8,9.4,2.7,1.1,1.3,1.9,1.42,0,0.629,0.656
+Darius Garland,Cavaliers,PG,Last Season (2024-25),75,30.7,20.6,2.9,6.7,1.2,0.1,2.5,2.68,2.8,0.472,0.878
+Darius Garland,Cavaliers,PG,Projection (2025-26),64,31.3,20.4,2.8,6.8,1.2,0.1,2.6,2.62,2.8,0.469,0.875
+Russell Westbrook,Kings,PG,Last Season (2024-25),75,27.9,13.3,4.9,6.1,1.4,0.5,3.2,1.89,1.3,0.449,0.661
+Russell Westbrook,Kings,PG,Projection (2025-26),67,24.9,12,4.6,5.5,1.2,0.4,2.8,1.96,1,0.448,0.665
+Jalen Suggs,Magic,SG,Last Season (2024-25),35,28.7,16.2,4,3.7,1.5,0.9,2.9,1.26,2.2,0.41,0.882
+Jalen Suggs,Magic,SG,Projection (2025-26),66,29.9,15.7,3.9,3.6,1.5,0.9,2.6,1.38,2.2,0.428,0.843
+Anfernee Simons,Celtics,PG,Last Season (2024-25),70,32.7,19.3,2.7,4.8,0.9,0.1,2,2.35,3.1,0.426,0.902
+Anfernee Simons,Celtics,PG,Projection (2025-26),71,34.2,20.4,2.9,5,0.8,0.1,2.2,2.28,3.2,0.428,0.901
+Brandon Miller,Hornets,SG,Last Season (2024-25),27,34.3,21,4.9,3.6,1.1,0.7,2.8,1.29,3.9,0.403,0.861
+Brandon Miller,Hornets,SG,Projection (2025-26),65,33.4,19.5,4.6,3.1,1,0.7,2.4,1.29,3.3,0.416,0.847
+Paul George,76ers,PF,Last Season (2024-25),41,32.6,16.2,5.3,4.3,1.8,0.5,2.6,1.68,2.3,0.43,0.814
+Paul George,76ers,PF,Projection (2025-26),60,33.1,18.6,5.4,4.1,1.7,0.5,2.5,1.64,2.7,0.446,0.856
+Jarrett Allen,Cavaliers,C,Last Season (2024-25),82,28,13.5,9.7,1.9,0.9,0.9,1.2,1.63,0,0.706,0.718
+Jarrett Allen,Cavaliers,C,Projection (2025-26),78,29.1,14.2,9.9,2.1,0.9,1,1.3,1.62,0,0.683,0.725
+Jalen Duren,Pistons,C,Last Season (2024-25),78,26.1,11.8,10.3,2.7,0.7,1.1,1.7,1.54,0,0.692,0.669
+Jalen Duren,Pistons,C,Projection (2025-26),76,28.3,12.7,11.1,2.7,0.7,1.1,1.9,1.42,0,0.675,0.687
+Zion Williamson,Pelicans,PF,Last Season (2024-25),30,28.5,24.6,7.2,5.3,1.2,0.9,3,1.77,0.1,0.567,0.656
+Zion Williamson,Pelicans,PF,Projection (2025-26),64,33,26.3,7.2,5.5,1.3,0.8,3.2,1.72,0.1,0.574,0.68
+Payton Pritchard,Celtics,PG,Last Season (2024-25),80,28.4,14.3,3.8,3.5,0.9,0.2,1,3.36,3.2,0.472,0.845
+Payton Pritchard,Celtics,PG,Projection (2025-26),79,28,13.7,3.8,3.6,0.8,0.2,1,3.59,3,0.471,0.835
+Lauri Markkanen,Jazz,SF,Last Season (2024-25),47,31.4,19,5.9,1.5,0.7,0.4,1.4,1.06,2.9,0.423,0.876
+Lauri Markkanen,Jazz,SF,Projection (2025-26),70,33.1,21.1,6.8,1.7,0.7,0.4,1.5,1.13,3.1,0.441,0.879
+Jaden McDaniels,Timberwolves,SF,Last Season (2024-25),82,32,12.2,5.7,2,1.3,0.9,1.2,1.72,1.2,0.477,0.813
+Jaden McDaniels,Timberwolves,SF,Projection (2025-26),80,32.2,12.2,5.2,1.9,1.3,0.9,1.2,1.58,1.3,0.483,0.792
+CJ McCollum,Wizards,PG,Last Season (2024-25),56,32.8,21.1,3.8,4.1,0.8,0.4,1.9,2.14,3.1,0.444,0.717
+CJ McCollum,Wizards,PG,Projection (2025-26),68,32,20.2,3.9,4.2,0.8,0.5,1.8,2.34,3.1,0.446,0.742
+Norman Powell,Heat,SF,Last Season (2024-25),60,32.7,21.8,3.2,2.1,1.2,0.2,1.8,1.16,3,0.484,0.804
+Norman Powell,Heat,SF,Projection (2025-26),72,34.5,22,3.4,2,1.2,0.2,1.8,1.11,3.1,0.484,0.808
+Ivica Zubac,Clippers,C,Last Season (2024-25),80,32.8,16.8,12.6,2.7,0.7,1.1,1.6,1.69,0,0.628,0.661
+Ivica Zubac,Clippers,C,Projection (2025-26),78,29.4,14.6,11.2,2.3,0.6,1,1.4,1.64,0,0.628,0.664
+Brandon Ingram,Raptors,SF,Last Season (2024-25),18,33,22.2,5.6,5.2,0.9,0.6,3.8,1.35,2.4,0.465,0.855
+Brandon Ingram,Raptors,SF,Projection (2025-26),65,33,21.8,5.3,5.4,0.8,0.6,3.2,1.69,1.8,0.478,0.828
+Kawhi Leonard,Clippers,PF,Last Season (2024-25),37,31.8,21.5,5.9,3.1,1.6,0.5,1.9,1.61,2.1,0.498,0.81
+Kawhi Leonard,Clippers,PF,Projection (2025-26),61,32.2,21.9,6,3.2,1.6,0.5,1.9,1.68,2.1,0.5,0.822
+Onyeka Okongwu,Hawks,C,Last Season (2024-25),74,27.8,13.4,8.9,2.3,0.9,0.9,1.2,1.87,0.6,0.567,0.759
+Onyeka Okongwu,Hawks,C,Projection (2025-26),76,28.2,13.3,8.9,2.1,0.9,1,1.2,1.76,0.6,0.575,0.764
+D'Angelo Russell,Mavericks,SG,Last Season (2024-25),58,25.5,12.6,2.8,5.1,1,0.4,1.9,2.75,1.9,0.39,0.834
+D'Angelo Russell,Mavericks,SG,Projection (2025-26),66,30.8,15.9,3.2,6.1,1,0.5,2.2,2.78,2.5,0.419,0.832
+Julius Randle,Timberwolves,PF,Last Season (2024-25),69,32.3,18.7,7.1,4.7,0.7,0.2,2.8,1.65,1.6,0.485,0.806
+Julius Randle,Timberwolves,PF,Projection (2025-26),71,32.9,19.8,7.5,4.6,0.7,0.2,2.9,1.59,1.7,0.48,0.797
+Malik Monk,Kings,SF,Last Season (2024-25),65,31.6,17.2,3.8,5.6,0.9,0.6,2.4,2.28,2.1,0.439,0.865
+Malik Monk,Kings,SF,Projection (2025-26),71,29.4,16.5,3.5,5.3,0.8,0.5,2.3,2.31,2.1,0.441,0.859
+Toumani Camara,Trail Blazers,SF,Last Season (2024-25),78,32.7,11.3,5.8,2.2,1.5,0.6,1.4,1.61,1.7,0.458,0.722
+Toumani Camara,Trail Blazers,SF,Projection (2025-26),77,32.4,11,5.8,2.1,1.4,0.6,1.4,1.5,1.6,0.457,0.732
+Donovan Clingan,Trail Blazers,C,Last Season (2024-25),67,19.8,6.5,7.9,1.1,0.5,1.6,1.1,1.07,0.2,0.539,0.596
+Donovan Clingan,Trail Blazers,C,Projection (2025-26),69,25.6,8.3,10.2,1.5,0.7,2.1,1.4,1.07,0.3,0.538,0.594
+Rudy Gobert,Timberwolves,C,Last Season (2024-25),72,33.2,12,10.9,1.8,0.8,1.4,1.2,1.43,0,0.669,0.674
+Rudy Gobert,Timberwolves,C,Projection (2025-26),74,31.5,12,10.8,1.5,0.7,1.5,1.3,1.16,0,0.666,0.662
+Christian Braun,Nuggets,SF,Last Season (2024-25),79,33.9,15.4,5.2,2.6,1.1,0.5,1,2.53,1.1,0.58,0.827
+Christian Braun,Nuggets,SF,Projection (2025-26),79,33.8,15.1,5.2,2.6,1.1,0.5,1,2.59,1.1,0.571,0.817
+Donte DiVincenzo,Timberwolves,PG,Last Season (2024-25),62,25.9,11.7,3.7,3.6,1.2,0.3,1.6,2.27,2.8,0.422,0.778
+Donte DiVincenzo,Timberwolves,PG,Projection (2025-26),72,26.7,12.3,3.8,3.4,1.2,0.3,1.5,2.27,2.9,0.429,0.772
+Jimmy Butler III,Warriors,PF,Last Season (2024-25),55,31.8,17.5,5.4,5.4,1.4,0.3,1.3,4.03,0.6,0.504,0.842
+Jimmy Butler III,Warriors,PF,Projection (2025-26),68,32.2,18.5,5.4,5.4,1.4,0.3,1.4,3.86,0.6,0.508,0.845
+Andrew Nembhard,Pacers,SG,Last Season (2024-25),65,29,10,3.3,5,1.2,0.2,1.7,2.91,0.8,0.458,0.794
+Andrew Nembhard,Pacers,SG,Projection (2025-26),73,33.7,14.2,3.6,5.8,1.4,0.2,2,2.9,1.2,0.464,0.792
+John Collins,Clippers,C,Last Season (2024-25),40,30.5,19,8.2,2,1,1,2.6,0.78,1.5,0.527,0.848
+John Collins,Clippers,C,Projection (2025-26),67,30.5,17.5,8.2,1.7,0.8,1,2.1,0.81,1.4,0.526,0.83
+Keyonte George,Jazz,SG,Last Season (2024-25),67,31.4,16.8,3.8,5.6,0.7,0.1,2.7,2.06,2.6,0.391,0.818
+Keyonte George,Jazz,SG,Projection (2025-26),72,32.2,16.8,3.8,5.7,0.7,0.1,2.8,2.03,2.6,0.39,0.825
+Tari Eason,Rockets,PF,Last Season (2024-25),57,24.9,12,6.4,1.5,1.7,0.9,1.1,1.28,1.1,0.487,0.76
+Tari Eason,Rockets,PF,Projection (2025-26),66,26.9,12.8,7,1.5,1.8,0.9,1.3,1.15,1.2,0.481,0.758
+Shaedon Sharpe,Trail Blazers,SF,Last Season (2024-25),72,31.2,18.5,4.5,2.8,0.9,0.2,2.1,1.32,2,0.452,0.785
+Shaedon Sharpe,Trail Blazers,SF,Projection (2025-26),72,34.4,19.8,4.9,2.9,0.9,0.3,2.2,1.32,2.2,0.451,0.784
+Tobias Harris,Pistons,SF,Last Season (2024-25),73,31.6,13.7,5.9,2.2,1,0.8,1.2,1.91,1.2,0.477,0.861
+Tobias Harris,Pistons,SF,Projection (2025-26),75,31.1,14.1,5.8,2.3,1,0.7,1.2,1.92,1.3,0.482,0.867
+RJ Barrett,Raptors,PF,Last Season (2024-25),58,32.2,21.1,6.3,5.4,0.8,0.3,2.8,1.9,1.8,0.468,0.63
+RJ Barrett,Raptors,PF,Projection (2025-26),70,32.4,20.9,6.1,4.9,0.7,0.3,2.7,1.81,1.8,0.467,0.652
+Matas Buzelis,Bulls,PF,Last Season (2024-25),80,18.9,8.6,3.5,1,0.4,0.9,0.9,1.07,1.2,0.454,0.815
+Matas Buzelis,Bulls,PF,Projection (2025-26),77,26.8,12.2,4.9,1.4,0.5,1.3,1.3,1.08,1.7,0.454,0.815
+Nic Claxton,Nets,C,Last Season (2024-25),70,26.9,10.3,7.4,2.2,0.9,1.4,1.2,1.8,0.1,0.563,0.513
+Nic Claxton,Nets,C,Projection (2025-26),74,27.1,10.6,7.9,2.1,0.8,1.6,1.2,1.74,0,0.59,0.522
+Santi Aldama,Grizzlies,C,Last Season (2024-25),65,25.5,12.5,6.4,2.9,0.8,0.4,1.1,2.65,1.8,0.483,0.691
+Santi Aldama,Grizzlies,C,Projection (2025-26),68,29,13.5,7,3,0.9,0.6,1.2,2.49,2,0.474,0.69
+Buddy Hield,Warriors,SF,Last Season (2024-25),82,22.8,11.1,3.2,1.6,0.8,0.3,1.1,1.47,2.5,0.417,0.828
+Buddy Hield,Warriors,SF,Projection (2025-26),82,24.2,11.8,3.4,2,0.9,0.3,1.2,1.67,2.6,0.426,0.833
+Chris Paul,Clippers,PG,Last Season (2024-25),82,28,8.8,3.6,7.4,1.3,0.3,1.6,4.69,1.7,0.427,0.924
+Chris Paul,Clippers,PG,Projection (2025-26),74,24.9,8,3.3,6.6,1.1,0.2,1.4,4.69,1.5,0.428,0.905
+Klay Thompson,Mavericks,SF,Last Season (2024-25),72,27.4,14,3.4,2,0.7,0.4,1.2,1.65,3,0.412,0.905
+Klay Thompson,Mavericks,SF,Projection (2025-26),73,28.4,15.6,3.5,2.1,0.7,0.4,1.3,1.61,3.2,0.42,0.905
+Isaiah Collier,Jazz,PG,Last Season (2024-25),71,25.9,8.7,3.3,6.3,0.9,0.2,2.9,2.14,0.6,0.422,0.682
+Isaiah Collier,Jazz,PG,Projection (2025-26),74,31.3,10.5,4,7.6,1.1,0.3,3.5,2.17,0.7,0.422,0.682
+Immanuel Quickley,Raptors,SG,Last Season (2024-25),33,27.7,17.1,3.5,5.8,0.7,0.1,1.8,3.29,2.6,0.42,0.867
+Immanuel Quickley,Raptors,SG,Projection (2025-26),69,28.4,16.6,3.7,5.1,0.8,0.1,1.6,3.2,2.5,0.429,0.859
+Ausar Thompson,Pistons,PF,Last Season (2024-25),59,22.5,10.1,5.1,2.3,1.7,0.7,1.4,1.68,0.2,0.535,0.641
+Ausar Thompson,Pistons,PF,Projection (2025-26),68,27.8,11.8,6.5,2.6,1.9,0.9,1.6,1.62,0.3,0.524,0.637
+Keon Ellis,Kings,SG,Last Season (2024-25),80,24.4,8.3,2.7,1.5,1.5,0.8,0.9,1.69,1.7,0.489,0.849
+Keon Ellis,Kings,SG,Projection (2025-26),78,23.8,8.1,2.6,1.5,1.5,0.8,0.9,1.67,1.7,0.488,0.846
+Isaiah Hartenstein,Thunder,C,Last Season (2024-25),57,27.9,11.2,10.7,3.8,0.8,1.1,1.7,2.27,0,0.581,0.675
+Isaiah Hartenstein,Thunder,C,Projection (2025-26),67,27,10.4,10.1,3.5,0.9,1.1,1.6,2.2,0,0.585,0.679
+Bub Carrington,Wizards,SG,Last Season (2024-25),82,30,9.8,4.2,4.4,0.7,0.3,1.7,2.58,1.7,0.401,0.812
+Bub Carrington,Wizards,SG,Projection (2025-26),78,32.3,10.6,4.5,4.8,0.7,0.3,1.9,2.53,1.8,0.402,0.814
+Devin Vassell,Spurs,SF,Last Season (2024-25),64,31,16.3,4,2.9,1.3,0.5,1.4,2.08,2.5,0.443,0.792
+Devin Vassell,Spurs,SF,Projection (2025-26),69,29.4,15.9,3.7,2.9,1.2,0.4,1.3,2.22,2.3,0.45,0.797
+Cam Whitmore,Wizards,SF,Last Season (2024-25),51,16.3,9.4,3,1,0.6,0.3,0.9,1.07,1.3,0.444,0.75
+Cam Whitmore,Wizards,SF,Projection (2025-26),69,28.9,16.9,5.3,1.6,1.1,0.5,1.6,1,2.3,0.445,0.743
+Mark Williams,Suns,C,Last Season (2024-25),44,26.6,15.3,10.2,2.5,0.7,1.2,1.6,1.54,0,0.604,0.804
+Mark Williams,Suns,C,Projection (2025-26),63,27.3,15.4,10.4,2.4,0.8,1.2,1.6,1.5,0,0.608,0.799
+Cam Thomas,Nets,SF,Last Season (2024-25),25,31.3,24,3.3,3.8,0.6,0.1,2.5,1.52,2.7,0.438,0.881
+Cam Thomas,Nets,SF,Projection (2025-26),65,33,24.4,3.5,3.5,0.7,0.2,2.3,1.52,2.6,0.44,0.87
+Kel'el Ware,Heat,C,Last Season (2024-25),64,22.2,9.3,7.4,0.9,0.6,1.1,0.9,1.05,0.5,0.554,0.687
+Kel'el Ware,Heat,C,Projection (2025-26),72,25.8,10.8,8.6,1.1,0.7,1.3,1,1.1,0.6,0.554,0.686
+Stephon Castle,Spurs,SG,Last Season (2024-25),81,26.7,14.7,3.7,4.1,0.9,0.3,2.2,1.88,1.2,0.428,0.724
+Stephon Castle,Spurs,SG,Projection (2025-26),77,28.6,15.8,3.9,4.4,1,0.3,2.3,1.92,1.3,0.428,0.723
+Royce O'Neale,Suns,SF,Last Season (2024-25),75,24.6,9.1,4.7,2.2,0.9,0.5,0.9,2.51,2.4,0.423,0.731
+Royce O'Neale,Suns,SF,Projection (2025-26),76,25.3,8.8,4.7,2.5,0.9,0.5,0.9,2.79,2.3,0.414,0.733
+Bennedict Mathurin,Pacers,SG,Last Season (2024-25),72,29.9,16.1,5.3,1.9,0.7,0.3,1.9,1.01,1.4,0.458,0.831
+Bennedict Mathurin,Pacers,SG,Projection (2025-26),74,34.1,18.5,5.9,2.2,0.7,0.4,2.2,1,1.6,0.455,0.83
+Herbert Jones,Pelicans,PF,Last Season (2024-25),20,32.5,10.3,3.9,3.3,1.9,0.5,1.8,1.86,1.1,0.436,0.825
+Herbert Jones,Pelicans,PF,Projection (2025-26),67,32.2,10.8,3.9,2.9,1.7,0.7,1.5,1.92,1.3,0.468,0.83
+Kyshawn George,Wizards,SF,Last Season (2024-25),68,26.5,8.7,4.2,2.5,1,0.7,1.4,1.74,1.7,0.372,0.753
+Kyshawn George,Wizards,SF,Projection (2025-26),73,28.2,9.2,4.5,2.6,1.1,0.8,1.5,1.73,1.8,0.372,0.745
+Jrue Holiday,Trail Blazers,SG,Last Season (2024-25),62,30.7,11.1,4.3,3.9,1.1,0.4,1.2,3.1,1.7,0.443,0.909
+Jrue Holiday,Trail Blazers,SG,Projection (2025-26),66,31.3,12.2,4.6,4.4,1,0.5,1.5,2.93,1.9,0.458,0.884
+Brook Lopez,Clippers,C,Last Season (2024-25),80,31.8,13,5,1.8,0.6,1.9,1.1,1.7,1.7,0.509,0.826
+Brook Lopez,Clippers,C,Projection (2025-26),78,23.8,10,3.9,1.3,0.4,1.5,0.8,1.63,1.3,0.508,0.826
+Luguentz Dort,Thunder,SF,Last Season (2024-25),71,29.3,10.1,4.1,1.6,1.1,0.5,0.7,2.25,2.4,0.435,0.717
+Luguentz Dort,Thunder,SF,Projection (2025-26),75,29.2,10.3,4.1,1.6,1.1,0.5,0.8,2,2.3,0.431,0.75
+Cameron Johnson,Nuggets,PF,Last Season (2024-25),57,31.6,18.8,4.3,3.4,0.9,0.4,1.7,1.96,2.8,0.475,0.893
+Cameron Johnson,Nuggets,PF,Projection (2025-26),65,30.2,15.3,4.3,2.9,1,0.4,1.4,2.08,2.5,0.468,0.876
+Deandre Ayton,Lakers,C,Last Season (2024-25),40,30.3,14.4,10.2,1.6,0.8,1,1.7,0.93,0.2,0.566,0.667
+Deandre Ayton,Lakers,C,Projection (2025-26),69,30.5,15.2,10.2,1.6,0.8,0.9,1.7,0.94,0.1,0.57,0.709
+Ty Jerome,Grizzlies,PG,Last Season (2024-25),70,19.9,12.5,2.5,3.4,1.1,0,1.3,2.58,1.6,0.516,0.872
+Ty Jerome,Grizzlies,PG,Projection (2025-26),72,22.5,14.4,2.8,3.8,1.2,0.1,1.5,2.54,1.8,0.527,0.896
+Jerami Grant,Trail Blazers,PF,Last Season (2024-25),47,32.4,14.4,3.5,2.1,0.9,1,1.4,1.55,2.3,0.373,0.849
+Jerami Grant,Trail Blazers,PF,Projection (2025-26),66,33,15.9,3.6,2.3,0.9,0.9,1.5,1.54,2.3,0.398,0.837
+Bilal Coulibaly,Wizards,SG,Last Season (2024-25),59,33,12.3,5,3.4,1.3,0.7,2.1,1.59,1.1,0.421,0.746
+Bilal Coulibaly,Wizards,SG,Projection (2025-26),68,34,12.3,5.1,3.2,1.3,0.8,2.1,1.52,1.1,0.423,0.739
+P.J. Washington,Mavericks,PF,Last Season (2024-25),57,32.2,14.7,7.8,2.3,1.1,1.1,2.1,1.11,1.6,0.453,0.722
+P.J. Washington,Mavericks,PF,Projection (2025-26),69,28.4,12.9,6.2,2,0.9,0.9,1.6,1.25,1.5,0.448,0.72
+Kelly Oubre Jr.,76ers,SG,Last Season (2024-25),60,34.7,15.1,6.1,1.8,1.5,0.5,1.3,1.35,1.2,0.47,0.751
+Kelly Oubre Jr.,76ers,SG,Projection (2025-26),69,33.6,15.3,5.8,1.7,1.4,0.5,1.3,1.3,1.3,0.461,0.751
+Aaron Nesmith,Pacers,SF,Last Season (2024-25),45,25,12,4,1.2,0.8,0.4,0.8,1.46,1.9,0.507,0.913
+Aaron Nesmith,Pacers,SF,Projection (2025-26),68,30.5,14,4.6,1.5,1,0.6,1,1.5,2.2,0.493,0.86
+Sam Hauser,Celtics,SF,Last Season (2024-25),71,21.7,8.5,3.2,0.9,0.6,0.2,0.3,2.78,2.3,0.451,1
+Sam Hauser,Celtics,SF,Projection (2025-26),74,29.1,11.5,4.3,1.3,0.7,0.3,0.5,2.59,3.2,0.45,0.933
+Daniel Gafford,Mavericks,C,Last Season (2024-25),57,21.6,12.3,6.8,1.4,0.4,1.8,1.2,1.21,0,0.702,0.689
+Daniel Gafford,Mavericks,C,Projection (2025-26),70,22.4,11.8,6.9,1.4,0.5,1.8,1.1,1.27,0,0.71,0.687
+Bobby Portis,Bucks,PF,Last Season (2024-25),49,25.4,13.9,8.4,2.1,0.7,0.5,1.2,1.82,1.3,0.466,0.836
+Bobby Portis,Bucks,PF,Projection (2025-26),69,26.5,14.6,8.7,1.9,0.7,0.5,1.2,1.58,1.3,0.48,0.818
+Dennis Schroder,Kings,PG,Last Season (2024-25),75,28.1,13.1,2.6,5.4,0.9,0.2,1.9,2.85,1.7,0.406,0.838
+Dennis Schroder,Kings,PG,Projection (2025-26),75,28.9,13.2,2.7,5.5,0.8,0.2,1.9,2.89,1.6,0.413,0.839
+De'Andre Hunter,Cavaliers,PF,Last Season (2024-25),64,27.2,17,4,1.4,0.8,0.2,1.3,1.12,2.5,0.47,0.846
+De'Andre Hunter,Cavaliers,PF,Projection (2025-26),72,29.5,17.6,4.3,1.5,0.8,0.2,1.4,1.07,2.4,0.469,0.844
+Quentin Grimes,76ers,SG,Last Season (2024-25),75,26.9,14.6,4.3,3,1,0.3,1.9,1.62,2.2,0.467,0.757
+Quentin Grimes,76ers,SG,Projection (2025-26),72,26.7,13.8,4,2.8,0.9,0.3,1.7,1.66,2.1,0.463,0.759
+Obi Toppin,Pacers,PF,Last Season (2024-25),79,19.6,10.5,4,1.6,0.6,0.4,0.9,1.88,1.4,0.529,0.781
+Obi Toppin,Pacers,PF,Projection (2025-26),78,23.5,12.2,4.7,1.9,0.7,0.5,1,1.9,1.6,0.532,0.776
+Tyus Jones,Magic,PG,Last Season (2024-25),81,26.8,10.2,2.4,5.3,0.9,0.1,1.1,4.71,2,0.448,0.895
+Tyus Jones,Magic,PG,Projection (2025-26),78,24.9,9.7,2.3,5.2,0.8,0.1,1,5.21,1.8,0.454,0.855
+Keegan Murray,Kings,SF,Last Season (2024-25),76,34.3,12.4,6.7,1.4,0.8,0.9,0.8,1.82,2,0.444,0.833
+Keegan Murray,Kings,SF,Projection (2025-26),77,33.7,13,6.2,1.5,0.8,0.8,0.8,1.87,2.2,0.447,0.824
+Kyle Kuzma,Bucks,SF,Last Season (2024-25),65,29.8,14.8,5.7,2.3,0.6,0.3,2.2,1.04,1.5,0.436,0.634
+Kyle Kuzma,Bucks,SF,Projection (2025-26),71,31.1,17.2,6.1,2.9,0.6,0.4,2.4,1.21,1.7,0.445,0.675
+Aaron Wiggins,Thunder,SG,Last Season (2024-25),76,23,12,3.9,1.8,0.8,0.2,0.9,1.94,1.7,0.488,0.831
+Aaron Wiggins,Thunder,SG,Projection (2025-26),76,25.7,13.1,4.3,1.9,0.9,0.3,1,1.89,1.8,0.492,0.828
+Brandin Podziemski,Warriors,PG,Last Season (2024-25),64,26.9,11.7,5.1,3.4,1.1,0.2,1.2,2.93,1.8,0.445,0.758
+Brandin Podziemski,Warriors,PG,Projection (2025-26),72,26.8,11.1,5.2,3.5,1,0.2,1.2,2.93,1.7,0.448,0.733
+Jose Alvarado,Pelicans,PG,Last Season (2024-25),56,24.4,10.3,2.4,4.6,1.3,0.3,1.5,3.01,2,0.392,0.811
+Jose Alvarado,Pelicans,PG,Projection (2025-26),72,23.5,9.9,2.4,4.2,1.3,0.2,1.4,2.99,1.9,0.395,0.798
+De'Anthony Melton,Warriors,SG,Last Season (2024-25),6,20.2,10.3,3.3,2.8,1.2,0.3,1.7,1.7,2.2,0.407,0.625
+De'Anthony Melton,Warriors,SG,Projection (2025-26),66,25.4,10.3,3.8,2.7,1.5,0.4,1.4,1.93,2.1,0.41,0.761
+Aaron Gordon,Nuggets,PF,Last Season (2024-25),51,28.4,14.7,4.8,3.2,0.5,0.3,1.4,2.25,1.5,0.531,0.81
+Aaron Gordon,Nuggets,PF,Projection (2025-26),74,29.4,14.6,5.5,3.3,0.6,0.4,1.4,2.35,1.2,0.542,0.741
+Zaccharie Risacher,Hawks,SF,Last Season (2024-25),75,24.6,12.6,3.6,1.2,0.7,0.5,1.2,1,1.6,0.458,0.711
+Zaccharie Risacher,Hawks,SF,Projection (2025-26),75,28.2,14.4,4.1,1.4,0.8,0.6,1.4,1,1.9,0.458,0.711
+T.J. McConnell,Pacers,PG,Last Season (2024-25),79,17.9,9.1,2.4,4.4,1.1,0.3,1.4,3.22,0.2,0.519,0.74
+T.J. McConnell,Pacers,PG,Projection (2025-26),68,21.7,11.1,3,7.2,1.2,0.3,1.7,4.22,0.3,0.529,0.76
+Nickeil Alexander-Walker,Hawks,SG,Last Season (2024-25),82,25.3,9.4,3.2,2.7,0.6,0.4,1.2,2.25,1.7,0.438,0.78
+Nickeil Alexander-Walker,Hawks,SG,Projection (2025-26),81,25.6,9.3,3.1,2.8,0.7,0.5,1.2,2.34,1.7,0.439,0.781
+Brice Sensabaugh,Jazz,SF,Last Season (2024-25),71,20.2,10.9,3,1.5,0.6,0.1,1.5,1.03,2.2,0.459,0.89
+Brice Sensabaugh,Jazz,SF,Projection (2025-26),72,25.7,13.7,3.8,2,0.8,0.1,1.9,1.05,2.8,0.456,0.883
+Jabari Smith Jr.,Rockets,C,Last Season (2024-25),57,30.1,12.2,7,1.1,0.4,0.7,1.1,0.98,1.7,0.438,0.825
+Jabari Smith Jr.,Rockets,C,Projection (2025-26),68,31.7,13.1,7.5,1.3,0.5,0.8,1.2,1.07,1.8,0.438,0.816
+Caris LeVert,Pistons,SF,Last Season (2024-25),64,24.9,12.1,3.2,3.4,0.9,0.5,1.2,2.83,1.7,0.467,0.71
+Caris LeVert,Pistons,SF,Projection (2025-26),70,26.3,12.5,3.4,3.8,0.9,0.5,1.3,2.92,1.6,0.451,0.726
+Jaden Ivey,Pistons,PG,Last Season (2024-25),30,30,17.6,4.1,4,0.9,0.4,3,1.34,2.1,0.46,0.733
+Jaden Ivey,Pistons,PG,Projection (2025-26),62,31.5,17.6,4.1,4.4,0.9,0.4,3,1.47,1.9,0.442,0.742
+Cason Wallace,Thunder,SG,Last Season (2024-25),68,27.6,8.4,3.4,2.5,1.8,0.5,0.9,2.93,1.1,0.474,0.811
+Cason Wallace,Thunder,SG,Projection (2025-26),74,26,8,3.1,2.3,1.6,0.5,0.8,2.88,1.1,0.477,0.811
+Yves Missi,Pelicans,C,Last Season (2024-25),73,26.8,9.1,8.2,1.4,0.5,1.3,1.1,1.21,0,0.547,0.623
+Yves Missi,Pelicans,C,Projection (2025-26),75,27.4,9.4,8.4,1.4,0.5,1.4,1.1,1.27,0,0.546,0.624
+Kentavious Caldwell-Pope,Grizzlies,SF,Last Season (2024-25),77,29.6,8.7,2.2,1.8,1.3,0.4,0.8,2.19,1.5,0.439,0.863
+Kentavious Caldwell-Pope,Grizzlies,SF,Projection (2025-26),77,30.2,9.2,2.3,2,1.3,0.5,0.9,2.23,1.5,0.447,0.87
+VJ Edgecombe,76ers,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+VJ Edgecombe,76ers,SG,Projection (2025-26),70,26.7,13.8,4.2,2.6,1.7,0.5,2.3,1.13,0.5,0.427,0.789
+Jusuf Nurkic,Jazz,C,Last Season (2024-25),51,20.8,8.9,7.8,2.3,0.8,0.7,1.9,1.19,0.6,0.477,0.664
+Jusuf Nurkic,Jazz,C,Projection (2025-26),68,22.9,9.6,8.7,2.7,0.9,0.8,2,1.35,0.5,0.491,0.658
+Bradley Beal,Clippers,SG,Last Season (2024-25),53,32,17,3.3,3.7,1.1,0.5,1.9,1.97,1.9,0.497,0.803
+Bradley Beal,Clippers,SG,Projection (2025-26),65,28.5,15.4,3.1,3.4,1,0.5,1.7,1.99,1.7,0.499,0.808
+Neemias Queta,Celtics,C,Last Season (2024-25),62,13.9,5,3.8,0.7,0.3,0.7,0.6,1.13,0,0.65,0.754
+Neemias Queta,Celtics,C,Projection (2025-26),69,28,10.2,7.8,1.5,0.6,1.4,1.3,1.16,0,0.649,0.754
+Kyle Filipowski,Jazz,PF,Last Season (2024-25),72,21.1,9.6,6.1,1.9,0.7,0.3,1.4,1.37,1.1,0.502,0.65
+Kyle Filipowski,Jazz,PF,Projection (2025-26),74,24.3,11.1,7,2.2,0.8,0.4,1.6,1.38,1.2,0.502,0.653
+Ace Bailey,Jazz,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Ace Bailey,Jazz,PF,Projection (2025-26),74,30.7,15.8,5.6,1.9,1,0.8,2.3,0.83,0.5,0.47,0.714
+Dylan Harper,Spurs,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Dylan Harper,Spurs,SG,Projection (2025-26),70,25.8,14.9,3.6,3.6,1.1,0.6,2,1.8,0.4,0.456,0.847
+Cedric Coward,Grizzlies,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Cedric Coward,Grizzlies,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Gary Trent Jr.,Bucks,SG,Last Season (2024-25),74,25.6,11.1,2.3,1.2,1,0.1,0.6,2.07,2.4,0.431,0.848
+Gary Trent Jr.,Bucks,SG,Projection (2025-26),73,29.2,13.4,2.6,1.4,1.1,0.1,0.7,2,2.7,0.43,0.829
+Kyrie Irving,Mavericks,SG,Last Season (2024-25),50,36,24.7,4.8,4.6,1.3,0.5,2.2,2.08,2.9,0.473,0.916
+Kyrie Irving,Mavericks,SG,Projection (2025-26),43,36,24.9,4.8,4.7,1.3,0.5,2.2,2.13,2.9,0.477,0.912
+Alex Caruso,Thunder,PG,Last Season (2024-25),54,19.3,7.1,2.9,2.5,1.6,0.6,0.7,3.7,1.1,0.446,0.824
+Alex Caruso,Thunder,PG,Projection (2025-26),68,20.7,7.3,3.1,2.7,1.6,0.6,0.8,3.41,1.2,0.451,0.809
+Dereck Lively II,Mavericks,C,Last Season (2024-25),36,23.1,8.7,7.5,2.4,0.6,1.6,1.1,2.07,0,0.702,0.63
+Dereck Lively II,Mavericks,C,Projection (2025-26),66,23.3,8.9,7.5,2.2,0.6,1.5,1.1,1.99,0,0.708,0.614
+Kevin Huerter,Bulls,SF,Last Season (2024-25),69,24.3,9.9,3,2.3,1,0.3,1,2.33,1.9,0.425,0.714
+Kevin Huerter,Bulls,SF,Projection (2025-26),69,26.5,11.2,3.3,2.6,1,0.4,1,2.59,2.1,0.437,0.726
+Spencer Dinwiddie,UNK,F,Last Season (2024-25),79,27,11,2.6,4.4,0.9,0.2,1.3,3.42,1.4,0.416,0.802
+Spencer Dinwiddie,UNK,F,Projection (2025-26),78,25.9,10.7,2.5,4.3,0.8,0.2,1.2,3.56,1.4,0.415,0.805
+Dillon Brooks,Suns,SG,Last Season (2024-25),75,31.8,14,3.7,1.7,0.8,0.2,1,1.68,2.5,0.429,0.818
+Dillon Brooks,Suns,SG,Projection (2025-26),74,31.5,13.7,3.6,1.8,0.8,0.2,1.1,1.64,2.3,0.425,0.817
+Collin Sexton,Hornets,PG,Last Season (2024-25),63,28,18.4,2.7,4.2,0.7,0.1,2.5,1.65,1.7,0.48,0.865
+Collin Sexton,Hornets,PG,Projection (2025-26),72,25.5,16.9,2.5,3.9,0.7,0.1,2.3,1.69,1.6,0.481,0.861
+Grayson Allen,Suns,PG,Last Season (2024-25),64,24.1,10.6,3,2.1,0.8,0.3,1.2,1.83,2.3,0.448,0.816
+Grayson Allen,Suns,PG,Projection (2025-26),67,26.6,11.3,3.3,2.4,0.9,0.4,1.2,2.01,2.4,0.461,0.835
+Zach Edey,Grizzlies,C,Last Season (2024-25),66,21.5,9.2,8.3,1,0.5,1.3,1.3,0.74,0.3,0.58,0.709
+Zach Edey,Grizzlies,C,Projection (2025-26),60,25.2,10.9,9.7,1.2,0.6,1.5,1.6,0.75,0.3,0.58,0.71
+Wendell Carter Jr.,Magic,C,Last Season (2024-25),68,25.9,9.1,7.2,2,0.8,0.6,1.1,1.74,0.5,0.46,0.737
+Wendell Carter Jr.,Magic,C,Projection (2025-26),73,26.8,9.8,7.5,2,0.8,0.6,1.2,1.66,0.6,0.47,0.736
+Ayo Dosunmu,Bulls,SG,Last Season (2024-25),46,30.3,12.3,3.5,4.5,0.9,0.4,1.5,3.01,1.3,0.492,0.785
+Ayo Dosunmu,Bulls,SG,Projection (2025-26),66,30.8,12.3,3.4,4.1,0.9,0.4,1.5,2.74,1.4,0.495,0.792
+Scoot Henderson,Trail Blazers,PG,Last Season (2024-25),66,26.7,12.7,3,5.1,1,0.2,2.7,1.89,1.6,0.419,0.767
+Scoot Henderson,Trail Blazers,PG,Projection (2025-26),70,31.8,15.2,3.6,6.1,1.2,0.2,3.3,1.85,1.8,0.411,0.776
+Saddiq Bey,Pelicans,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Saddiq Bey,Pelicans,PF,Projection (2025-26),72,29.3,13.3,5.5,1.4,0.8,0.2,0.9,1.55,1.8,0.419,0.847
+Chris Boucher,Celtics,C,Last Season (2024-25),50,17.3,10,4.5,0.7,0.5,0.5,0.6,1.14,1.4,0.492,0.782
+Chris Boucher,Celtics,C,Projection (2025-26),68,22.8,12.6,6,0.8,0.6,0.7,0.8,1,1.6,0.492,0.779
+Tre Johnson,Wizards,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Tre Johnson,Wizards,SG,Projection (2025-26),72,30.2,16.1,2.6,2.3,1.2,0.4,2.5,0.92,0.8,0.431,0.842
+Jordan Clarkson,Knicks,SF,Last Season (2024-25),37,26.1,16.2,3.2,3.7,0.8,0.2,2.3,1.6,2.3,0.409,0.797
+Jordan Clarkson,Knicks,SF,Projection (2025-26),65,25.6,15.8,3.1,3.7,0.7,0.2,2.3,1.61,2.1,0.417,0.812
+Cole Anthony,Bucks,PG,Last Season (2024-25),67,18.4,9.4,3,2.9,0.7,0.5,1.5,1.85,1.1,0.424,0.823
+Cole Anthony,Bucks,PG,Projection (2025-26),69,22.1,11.3,3.7,3.3,0.8,0.5,1.7,1.95,1.3,0.428,0.829
+Kon Knueppel,Hornets,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Kon Knueppel,Hornets,SG,Projection (2025-26),71,31.1,15.4,4.2,2.7,0.8,0.4,1.6,1.68,0.7,0.469,0.891
+Collin Murray-Boyles,Raptors,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Collin Murray-Boyles,Raptors,PF,Projection (2025-26),72,22.9,11.9,5.7,1.6,0.8,1,1.8,0.88,0.1,0.544,0.709
+Harrison Barnes,Spurs,PF,Last Season (2024-25),82,27.2,12.3,3.8,1.7,0.5,0.2,0.6,2.72,1.9,0.508,0.809
+Harrison Barnes,Spurs,PF,Projection (2025-26),82,26.4,11.8,3.5,1.5,0.5,0.2,0.6,2.51,1.8,0.497,0.815
+Jonas Valanciunas,Nuggets,C,Last Season (2024-25),81,18.8,10.4,7.7,2,0.5,0.6,1.5,1.37,0.1,0.55,0.879
+Jonas Valanciunas,Nuggets,C,Projection (2025-26),77,18.6,10.2,7.5,1.8,0.4,0.6,1.4,1.29,0.2,0.552,0.851
+Jaime Jaquez Jr.,Heat,SG,Last Season (2024-25),66,20.8,8.6,4.4,2.5,0.9,0.2,1.5,1.69,0.6,0.461,0.754
+Jaime Jaquez Jr.,Heat,SG,Projection (2025-26),73,25,10.4,4.8,2.8,1.1,0.2,1.7,1.65,0.7,0.47,0.766
+Naji Marshall,Mavericks,PF,Last Season (2024-25),69,27.8,13.2,4.8,3,1,0.2,1.6,1.86,0.9,0.508,0.812
+Naji Marshall,Mavericks,PF,Projection (2025-26),73,25.6,11.6,4.4,2.7,0.9,0.2,1.5,1.79,0.9,0.495,0.81
+Khris Middleton,Wizards,SF,Last Season (2024-25),37,22.9,11.9,3.7,4.1,0.9,0.2,1.5,2.68,1.3,0.475,0.857
+Khris Middleton,Wizards,SF,Projection (2025-26),62,23.5,12.5,3.9,4.3,0.9,0.2,1.7,2.54,1.4,0.476,0.853
+Jeremy Sochan,Spurs,PF,Last Season (2024-25),54,25.3,11.4,6.5,2.4,0.8,0.5,1.6,1.52,0.5,0.535,0.696
+Jeremy Sochan,Spurs,PF,Projection (2025-26),67,26.4,11.5,6.4,2.6,0.8,0.5,1.6,1.63,0.6,0.503,0.714
+Nique Clifford,Kings,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Nique Clifford,Kings,SG,Projection (2025-26),71,21.7,10.7,4.6,2.9,0.9,0.6,1.7,1.7,0.3,0.489,0.764
+Keldon Johnson,Spurs,PF,Last Season (2024-25),77,23.8,12.7,4.8,1.6,0.6,0.3,1,1.62,1.1,0.482,0.773
+Keldon Johnson,Spurs,PF,Projection (2025-26),74,24.5,13.4,4.7,1.9,0.6,0.3,1.1,1.74,1.3,0.472,0.77
+Jared McCain,76ers,SG,Last Season (2024-25),23,25.8,15.3,2.4,2.6,0.7,0,1.6,1.62,2.2,0.46,0.875
+Jared McCain,76ers,SG,Projection (2025-26),71,29.4,17.5,2.8,3,0.7,0,1.8,1.66,2.5,0.46,0.874
+Clint Capela,Rockets,C,Last Season (2024-25),55,21.5,8.9,8.5,1.1,0.6,1,0.9,1.32,0,0.559,0.536
+Clint Capela,Rockets,C,Projection (2025-26),66,22.4,9.5,9,1.1,0.6,1.1,0.9,1.24,0,0.575,0.576
+Derik Queen,Pelicans,C,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Derik Queen,Pelicans,C,Projection (2025-26),66,24.7,11.9,5.7,1.6,0.9,1,1.6,1,0,0.511,0.754
+Carter Bryant,Spurs,SF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Carter Bryant,Spurs,SF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Jonathan Kuminga,Warriors,PF,Last Season (2024-25),47,24.3,15.3,4.6,2.2,0.8,0.4,1.5,1.46,1,0.454,0.668
+Jonathan Kuminga,Warriors,PF,Projection (2025-26),68,24.4,14.9,4.5,2.2,0.8,0.5,1.5,1.47,0.9,0.481,0.689
+Jeremiah Fears,Pelicans,PG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Jeremiah Fears,Pelicans,PG,Projection (2025-26),72,25.6,13.6,2.9,3.1,1.1,0.1,1.7,1.83,0.6,0.427,0.849
+Tre Jones,Bulls,PG,Last Season (2024-25),46,19.7,7.2,2.5,4.2,0.8,0.2,0.8,5.49,0.4,0.538,0.821
+Tre Jones,Bulls,PG,Projection (2025-26),65,23.1,8.6,3,5,0.9,0.2,1.1,4.51,0.6,0.51,0.837
+Mike Conley,Timberwolves,PG,Last Season (2024-25),71,24.7,8.2,2.6,4.5,1.1,0.2,1.1,4.25,1.8,0.4,0.9
+Mike Conley,Timberwolves,PG,Projection (2025-26),68,24,8.4,2.4,4.6,1,0.2,1.1,4.17,1.8,0.416,0.898
+Killian Hayes,UNK,F,Last Season (2024-25),6,27.2,9,3,5.2,0.7,0.7,1.5,3.44,1.3,0.419,0.833
+Killian Hayes,UNK,F,Projection (2025-26),64,26.9,9.1,2.9,5.6,1,0.5,1.8,3.11,1,0.393,0.794
+Al Horford,Warriors,PF,Last Season (2024-25),60,27.7,9,6.2,2.1,0.6,0.9,0.8,2.78,1.9,0.423,0.895
+Al Horford,Warriors,PF,Projection (2025-26),61,27.8,9,6.2,2.3,0.6,0.9,0.7,3.26,1.9,0.446,0.865
+Kris Dunn,Clippers,PG,Last Season (2024-25),74,24.1,6.4,3.4,2.8,1.7,0.4,1,2.84,1,0.439,0.682
+Kris Dunn,Clippers,PG,Projection (2025-26),70,23.2,6.4,3.3,3.1,1.6,0.4,1,3.1,1,0.446,0.679
+Terance Mann,Nets,SF,Last Season (2024-25),67,21.1,7.7,3,1.8,0.7,0.2,0.7,2.57,0.9,0.496,0.691
+Terance Mann,Nets,SF,Projection (2025-26),74,25.9,9.4,3.6,2.1,0.8,0.3,0.8,2.63,1.1,0.504,0.74
+Gradey Dick,Raptors,SF,Last Season (2024-25),54,29.5,14.4,3.6,1.8,0.9,0.2,1.5,1.18,2.1,0.41,0.858
+Gradey Dick,Raptors,SF,Projection (2025-26),71,28.6,13.8,3.4,1.7,0.9,0.2,1.5,1.13,2,0.411,0.854
+Dejounte Murray,Pelicans,PG,Last Season (2024-25),31,32.6,17.5,6.5,7.4,2,0.4,3.4,2.15,1.7,0.393,0.823
+Dejounte Murray,Pelicans,PG,Projection (2025-26),38,34.3,19.7,5.9,6.8,1.7,0.3,2.9,2.35,2,0.43,0.812
+Cody Martin,UNK,F,Last Season (2024-25),53,22.1,6.8,4.2,2,1.1,0.6,1,2.06,0.8,0.418,0.705
+Cody Martin,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Goga Bitadze,Magic,C,Last Season (2024-25),70,20.5,7.2,6.6,2,0.7,1.4,1,1.9,0,0.611,0.639
+Goga Bitadze,Magic,C,Projection (2025-26),67,19.3,6.7,6.2,1.8,0.7,1.3,1,1.81,0,0.606,0.636
+Guerschon Yabusele,Knicks,PF,Last Season (2024-25),70,27,11,5.6,2.1,0.8,0.3,1.2,1.7,1.5,0.501,0.725
+Guerschon Yabusele,Knicks,PF,Projection (2025-26),72,23.9,9.7,5,1.9,0.7,0.3,1.1,1.73,1.3,0.501,0.73
+Jaylen Wells,Grizzlies,SG,Last Season (2024-25),79,25.9,10.4,3.4,1.7,0.6,0.1,0.9,1.96,1.7,0.425,0.822
+Jaylen Wells,Grizzlies,SG,Projection (2025-26),75,27.7,11.5,3.6,1.8,0.6,0.1,0.9,1.99,1.9,0.441,0.837
+Nick Richards,Suns,C,Last Season (2024-25),57,22,9.3,8.2,0.9,0.2,1,1.4,0.6,0,0.591,0.744
+Nick Richards,Suns,C,Projection (2025-26),69,22.6,9.2,7.9,0.8,0.3,1,1.3,0.61,0,0.617,0.746
+Khaman Maluach,Suns,C,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Khaman Maluach,Suns,C,Projection (2025-26),72,20.2,6.7,5.3,0.7,0.7,1.5,0.8,0.86,0.1,0.566,0.722
+Rui Hachimura,Lakers,SF,Last Season (2024-25),59,31.6,13.1,5,1.4,0.8,0.4,0.8,1.69,1.7,0.509,0.77
+Rui Hachimura,Lakers,SF,Projection (2025-26),61,29.7,13,4.8,1.3,0.7,0.4,0.8,1.61,1.6,0.514,0.759
+Isaiah Stewart,Pistons,PF,Last Season (2024-25),72,19.9,6,5.5,1.7,0.4,1.4,0.9,1.81,0.2,0.559,0.759
+Isaiah Stewart,Pistons,PF,Projection (2025-26),71,21,6.6,5.7,1.7,0.4,1.3,1,1.7,0.4,0.543,0.761
+Thomas Sorber,Thunder,C,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Thomas Sorber,Thunder,C,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Duncan Robinson,Pistons,SF,Last Season (2024-25),74,24.1,11,2.3,2.4,0.5,0.1,1.2,2.05,2.6,0.437,0.887
+Duncan Robinson,Pistons,SF,Projection (2025-26),73,24.7,11.3,2.3,2.4,0.6,0.1,1.2,1.99,2.6,0.44,0.897
+Anthony Black,Magic,SG,Last Season (2024-25),78,24.1,9.4,2.9,3.1,1.1,0.6,1.8,1.73,0.8,0.423,0.761
+Anthony Black,Magic,SG,Projection (2025-26),76,22.8,8.6,2.8,2.8,1,0.6,1.6,1.75,0.8,0.426,0.749
+Mitchell Robinson,Knicks,C,Last Season (2024-25),17,17.1,5.1,5.9,0.8,0.9,1.1,0.6,1.3,0,0.661,0.684
+Mitchell Robinson,Knicks,C,Projection (2025-26),66,20.3,5.7,7.1,0.8,1,1.2,0.7,1.15,0,0.648,0.576
+Tim Hardaway Jr.,Nuggets,SF,Last Season (2024-25),77,28,11,2.4,1.6,0.5,0.1,0.6,2.56,2.2,0.406,0.855
+Tim Hardaway Jr.,Nuggets,SF,Projection (2025-26),77,27.9,11.9,2.7,1.6,0.5,0.1,0.7,2.28,2.3,0.404,0.844
+Taurean Prince,Bucks,SF,Last Season (2024-25),80,27.1,8.2,3.6,1.9,1,0.2,1,1.89,1.8,0.457,0.813
+Taurean Prince,Bucks,SF,Projection (2025-26),78,26.9,8.3,3.4,1.8,0.9,0.2,1,1.79,1.8,0.454,0.782
+Ochai Agbaji,Raptors,SG,Last Season (2024-25),64,27.2,10.4,3.8,1.5,0.9,0.5,0.8,1.81,1.6,0.498,0.708
+Ochai Agbaji,Raptors,SG,Projection (2025-26),72,25.5,9.3,3.5,1.4,0.8,0.5,0.8,1.74,1.4,0.481,0.707
+Kelly Olynyk,Spurs,PF,Last Season (2024-25),44,20.3,8.7,4.7,2.9,0.8,0.4,1.7,1.68,0.8,0.5,0.769
+Kelly Olynyk,Spurs,PF,Projection (2025-26),62,22,9.5,5,3.5,0.8,0.4,1.9,1.84,0.9,0.516,0.8
+Matisse Thybulle,Trail Blazers,SG,Last Season (2024-25),15,20.7,7.5,3.5,1.9,2.2,0.6,0.9,2.15,1.4,0.477,0.467
+Matisse Thybulle,Trail Blazers,SG,Projection (2025-26),66,22.6,6.3,2.8,1.5,1.9,0.7,0.7,2.15,1.3,0.437,0.587
+Malcolm Brogdon,Knicks,SG,Last Season (2024-25),24,23.5,12.7,3.8,4.1,0.5,0.2,1.6,2.58,0.7,0.433,0.88
+Malcolm Brogdon,Knicks,SG,Projection (2025-26),55,24.8,13.7,3.9,4.2,0.6,0.2,1.6,2.63,1.2,0.446,0.87
+Julian Champagnie,Spurs,SF,Last Season (2024-25),82,23.6,9.9,3.9,1.4,0.7,0.4,0.9,1.5,2.2,0.415,0.904
+Julian Champagnie,Spurs,SF,Projection (2025-26),76,22.3,9.1,3.6,1.3,0.7,0.4,0.9,1.46,2,0.415,0.881
+Bogdan Bogdanovic,Clippers,SF,Last Season (2024-25),54,24.9,10.8,2.9,2.7,0.8,0.2,1.4,1.97,1.9,0.427,0.879
+Bogdan Bogdanovic,Clippers,SF,Projection (2025-26),65,24.4,11.6,2.8,2.6,0.8,0.2,1.3,1.99,2.1,0.428,0.882
+Terry Rozier,Heat,SG,Last Season (2024-25),64,25.9,10.6,3.7,2.6,0.6,0.2,1.2,2.14,1.4,0.391,0.852
+Terry Rozier,Heat,SG,Projection (2025-26),63,25.6,12.2,3.5,3.1,0.7,0.2,1.3,2.38,1.6,0.408,0.849
+Isaiah Joe,Thunder,SG,Last Season (2024-25),74,21.7,10.2,2.6,1.6,0.6,0.1,0.5,3.13,2.6,0.44,0.821
+Isaiah Joe,Thunder,SG,Projection (2025-26),74,21.2,10,2.6,1.5,0.6,0.1,0.5,3,2.5,0.442,0.831
+Nikola Jovic,Heat,PF,Last Season (2024-25),46,25.2,10.7,3.9,2.8,0.8,0.3,1.3,2.18,1.7,0.455,0.828
+Nikola Jovic,Heat,PF,Projection (2025-26),62,24.6,10.5,3.9,2.8,0.8,0.3,1.3,2.15,1.7,0.456,0.821
+Bruce Brown,Nuggets,SF,Last Season (2024-25),41,22.4,8.3,4,2,0.8,0.2,1,2.15,0.7,0.421,0.815
+Bruce Brown,Nuggets,SF,Projection (2025-26),67,24.9,9.5,4.1,2.5,0.9,0.3,1.1,2.27,0.8,0.448,0.802
+Max Christie,Mavericks,SG,Last Season (2024-25),78,27.2,9.6,3.3,1.9,0.8,0.4,1.1,1.66,1.5,0.427,0.855
+Max Christie,Mavericks,SG,Projection (2025-26),74,26.3,9.1,3.3,1.8,0.8,0.4,1.1,1.64,1.4,0.428,0.85
+Davion Mitchell,Heat,PG,Last Season (2024-25),74,27.4,7.9,2.3,4.9,1,0.2,1.7,2.84,1.1,0.468,0.69
+Davion Mitchell,Heat,PG,Projection (2025-26),74,24,7.1,2,4,0.8,0.2,1.4,2.85,1,0.465,0.687
+Isaiah Jackson,Pacers,C,Last Season (2024-25),5,16.8,7,5.6,1,0.6,1.6,1,1,0,0.609,0.5
+Isaiah Jackson,Pacers,C,Projection (2025-26),62,17.7,8.2,5.1,1,0.6,1.5,0.9,1.11,0,0.606,0.678
+Georges Niang,Jazz,PF,Last Season (2024-25),79,21.5,9.9,3.4,1.4,0.4,0.2,1,1.35,2.1,0.461,0.793
+Georges Niang,Jazz,PF,Projection (2025-26),80,21.4,9.7,3.3,1.3,0.4,0.2,1,1.3,2,0.458,0.804
+Robert Williams III,Trail Blazers,C,Last Season (2024-25),20,17.6,5.8,5.9,1.1,0.7,1.7,0.9,1.24,0.1,0.641,0.882
+Robert Williams III,Trail Blazers,C,Projection (2025-26),61,18.1,6,6.1,1.1,0.6,1.6,0.9,1.22,0,0.652,0.855
+Kyle Anderson,Jazz,PF,Last Season (2024-25),61,16.5,5.9,3.4,2.4,0.7,0.5,0.6,3.92,0.4,0.469,0.738
+Kyle Anderson,Jazz,PF,Projection (2025-26),69,19.2,6.3,3.6,3.1,0.8,0.6,0.8,3.89,0.4,0.473,0.722
+Ryan Dunn,Suns,SF,Last Season (2024-25),74,19,6.9,3.6,0.8,0.6,0.5,0.5,1.43,1.1,0.43,0.487
+Ryan Dunn,Suns,SF,Projection (2025-26),77,21.9,7.9,4.1,0.9,0.7,0.6,0.6,1.5,1.3,0.43,0.478
+Caleb Martin,Mavericks,SF,Last Season (2024-25),45,27.1,7.9,3.9,2.1,1,0.5,1.2,1.7,0.8,0.424,0.622
+Caleb Martin,Mavericks,SF,Projection (2025-26),69,27.5,8.7,4.2,2.1,0.9,0.5,1.2,1.75,1,0.432,0.672
+Peyton Watson,Nuggets,PF,Last Season (2024-25),68,24.4,8.1,3.4,1.4,0.7,1.4,0.8,1.68,0.7,0.477,0.693
+Peyton Watson,Nuggets,PF,Projection (2025-26),68,22.8,7.7,3.4,1.3,0.7,1.3,0.8,1.63,0.7,0.475,0.689
+Moritz Wagner,Magic,C,Last Season (2024-25),30,18.8,12.9,4.9,1.4,0.8,0.4,1.6,0.86,0.9,0.562,0.718
+Moritz Wagner,Magic,C,Projection (2025-26),63,18.4,11.9,4.7,1.3,0.7,0.3,1.4,0.93,0.7,0.571,0.752
+AJ Green,Bucks,SG,Last Season (2024-25),73,22.8,7.4,2.4,1.5,0.5,0.1,0.5,2.7,2.1,0.429,0.815
+AJ Green,Bucks,SG,Projection (2025-26),74,26,8.9,2.7,1.7,0.6,0.1,0.6,2.86,2.5,0.446,0.833
+Christian Wood,UNK,F,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Christian Wood,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Luke Kornet,Spurs,C,Last Season (2024-25),73,18.7,6,5.3,1.6,0.5,1,0.4,3.77,0,0.668,0.691
+Luke Kornet,Spurs,C,Projection (2025-26),72,17.5,5.7,4.9,1.4,0.4,0.9,0.4,3.48,0,0.672,0.733
+Andre Drummond,76ers,C,Last Season (2024-25),40,18.7,7.3,7.8,0.9,1,0.5,1.4,0.62,0.1,0.5,0.622
+Andre Drummond,76ers,C,Projection (2025-26),69,17.4,7.5,8,0.7,0.9,0.5,1.2,0.58,0,0.529,0.602
+Corey Kispert,Wizards,SG,Last Season (2024-25),61,26.3,11.6,3,1.7,0.4,0.2,1,1.61,2,0.451,0.852
+Corey Kispert,Wizards,SG,Projection (2025-26),71,25.2,11.5,2.8,1.6,0.4,0.2,1,1.61,2,0.465,0.813
+Kevon Looney,Pelicans,C,Last Season (2024-25),76,15.1,4.5,6.1,1.6,0.6,0.5,0.5,3.03,0,0.514,0.566
+Kevon Looney,Pelicans,C,Projection (2025-26),76,16.2,4.8,6.3,1.7,0.6,0.5,0.5,3.39,0,0.544,0.586
+Danny Wolf,Nets,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Danny Wolf,Nets,PF,Projection (2025-26),71,19.8,7.7,4.8,2.2,0.4,0.9,1.4,1.58,0.2,0.496,0.669
+Will Riley,Wizards,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Will Riley,Wizards,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Asa Newell,Hawks,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Asa Newell,Hawks,PF,Projection (2025-26),70,19.4,6.3,4.9,0.8,0.8,1.2,0.9,0.89,0.1,0.531,0.755
+Drake Powell,Nets,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Drake Powell,Nets,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Jaylen Clark,Timberwolves,SG,Last Season (2024-25),40,13.1,4.1,1.3,0.7,0.9,0.1,0.2,3.25,0.6,0.467,0.784
+Jaylen Clark,Timberwolves,SG,Projection (2025-26),68,24.2,7.8,2.5,1.2,1.7,0.1,0.4,3.04,1,0.478,0.802
+Ziaire Williams,Nets,SF,Last Season (2024-25),63,24.5,10,4.6,1.3,1,0.4,1.1,1.25,1.6,0.412,0.821
+Ziaire Williams,Nets,SF,Projection (2025-26),68,23.9,9.8,4.4,1.3,0.9,0.4,1.1,1.17,1.5,0.41,0.822
+Max Strus,Cavaliers,SG,Last Season (2024-25),50,25.5,9.4,4.3,3.2,0.5,0.2,1.1,2.93,2.3,0.442,0.824
+Max Strus,Cavaliers,SG,Projection (2025-26),57,27.5,10.4,4.3,3.2,0.6,0.3,1.2,2.68,2.3,0.429,0.824
+Terrence Shannon Jr.,Timberwolves,SG,Last Season (2024-25),32,10.6,4.3,1.5,1,0.2,0.2,0.5,2.13,0.3,0.482,0.81
+Terrence Shannon Jr.,Timberwolves,SG,Projection (2025-26),70,23,9.6,3.2,2.2,0.5,0.3,1,2.2,0.8,0.497,0.827
+Jonathan Mogbo,Raptors,PF,Last Season (2024-25),63,20.4,6.2,4.9,2.3,0.9,0.5,1.1,2.09,0.3,0.438,0.732
+Jonathan Mogbo,Raptors,PF,Projection (2025-26),68,21.2,6.6,5.1,2.4,0.9,0.6,1.2,1.99,0.3,0.449,0.737
+Brandon Clarke,Grizzlies,C,Last Season (2024-25),64,18.9,8.3,5.1,1,0.8,0.6,0.6,1.61,0,0.621,0.701
+Brandon Clarke,Grizzlies,C,Projection (2025-26),64,18.9,8.3,5.1,1,0.8,0.6,0.7,1.42,0,0.622,0.7
+Ronald Holland II,Pistons,SF,Last Season (2024-25),81,15.7,6.4,2.7,1,0.6,0.2,0.9,1.14,0.4,0.474,0.754
+Ronald Holland II,Pistons,SF,Projection (2025-26),78,20.4,8.8,3.5,1.3,0.8,0.3,1.2,1.07,0.6,0.495,0.763
+Grant Williams,Hornets,PF,Last Season (2024-25),16,29.9,10.4,5.1,2.3,1.1,0.8,1.8,1.32,1.7,0.439,0.838
+Grant Williams,Hornets,PF,Projection (2025-26),61,28.1,9.8,4.6,2.1,0.7,0.6,1.4,1.51,1.6,0.45,0.793
+Tre Mann,Hornets,SG,Last Season (2024-25),13,24.5,14.1,2.9,3,0.5,0.3,1.9,1.56,1.8,0.435,0.905
+Tre Mann,Hornets,SG,Projection (2025-26),65,22.3,11.1,2.9,2.8,0.7,0.2,1.5,1.86,1.5,0.429,0.847
+Marcus Smart,Lakers,PG,Last Season (2024-25),34,20,9,2.1,3.2,1.1,0.3,1.6,2.02,1.4,0.393,0.761
+Marcus Smart,Lakers,PG,Projection (2025-26),62,22,9.4,2.3,3.7,1.2,0.3,1.7,2.18,1.5,0.398,0.762
+Adem Bona,76ers,C,Last Season (2024-25),58,15.7,5.8,4.2,0.5,0.4,1.2,1.1,0.44,0,0.703,0.67
+Adem Bona,76ers,C,Projection (2025-26),62,20.4,7.6,5.5,0.6,0.6,1.5,1.4,0.43,0,0.712,0.684
+Mason Plumlee,Hornets,C,Last Season (2024-25),74,17.6,4.5,6.1,1.8,0.4,0.6,0.8,2.27,0,0.619,0.648
+Mason Plumlee,Hornets,C,Projection (2025-26),72,18.3,5.2,6.4,1.9,0.5,0.6,0.9,2.11,0,0.628,0.653
+Luke Kennard,Hawks,SG,Last Season (2024-25),65,22.7,8.9,2.8,3.3,0.8,0.1,1.1,2.99,1.7,0.478,0.895
+Luke Kennard,Hawks,SG,Projection (2025-26),68,20.8,8.2,2.6,2.9,0.7,0.1,1,2.9,1.7,0.475,0.907
+Rob Dillingham,Timberwolves,PG,Last Season (2024-25),49,10.6,4.5,1,2,0.4,0,1.1,1.85,0.5,0.441,0.533
+Rob Dillingham,Timberwolves,PG,Projection (2025-26),68,22.7,9.6,2.2,4.3,0.9,0,2.3,1.87,1.1,0.441,0.521
+Jalen Smith,Bulls,C,Last Season (2024-25),64,15.1,8.2,5.6,1,0.3,0.7,0.6,1.76,1.1,0.466,0.809
+Jalen Smith,Bulls,C,Projection (2025-26),66,15.9,8.6,5.6,1,0.3,0.7,0.7,1.43,1.1,0.492,0.778
+Miles McBride,Knicks,PG,Last Season (2024-25),64,25,9.5,2.5,2.9,1,0.3,0.6,4.56,1.8,0.406,0.813
+Miles McBride,Knicks,PG,Projection (2025-26),67,22.5,8.6,2.1,2.5,0.9,0.2,0.6,4.2,1.6,0.413,0.817
+Dalton Knecht,Lakers,SF,Last Season (2024-25),78,19.1,9.1,2.8,0.8,0.3,0.1,0.5,1.78,1.6,0.461,0.762
+Dalton Knecht,Lakers,SF,Projection (2025-26),76,21.5,10.1,3.1,1,0.3,0.1,0.5,2,1.8,0.461,0.758
+Larry Nance Jr.,Cavaliers,C,Last Season (2024-25),24,19.3,8.5,4.3,1.6,0.8,0.5,0.7,2.38,1.4,0.516,0.692
+Larry Nance Jr.,Cavaliers,C,Projection (2025-26),61,19.9,7.2,4.8,1.7,0.9,0.5,0.7,2.42,0.9,0.548,0.714
+Patrick Williams,Bulls,PF,Last Season (2024-25),63,25,9,3.8,2,0.8,0.5,1.4,1.44,1.5,0.397,0.723
+Patrick Williams,Bulls,PF,Projection (2025-26),66,25.6,9.2,3.8,1.8,0.8,0.6,1.3,1.38,1.5,0.409,0.744
+Tristan da Silva,Magic,SF,Last Season (2024-25),74,22,7.2,3.3,1.5,0.4,0.2,0.8,2.02,1.1,0.412,0.873
+Tristan da Silva,Magic,SF,Projection (2025-26),76,24.2,8,3.6,1.7,0.5,0.3,0.8,2.11,1.2,0.419,0.882
+Lonzo Ball,Cavaliers,PG,Last Season (2024-25),35,22.1,7.6,3.4,3.3,1.3,0.5,1.2,2.8,1.9,0.366,0.815
+Lonzo Ball,Cavaliers,PG,Projection (2025-26),56,22.1,7.6,3.4,3.3,1.3,0.5,1.2,2.76,1.9,0.365,0.822
+Trayce Jackson-Davis,Warriors,C,Last Season (2024-25),62,15.6,6.6,5,1.7,0.4,0.6,0.7,2.31,0,0.576,0.578
+Trayce Jackson-Davis,Warriors,C,Projection (2025-26),68,15.9,6.9,5,1.6,0.4,0.7,0.7,2.27,0,0.604,0.569
+Jarace Walker,Pacers,PF,Last Season (2024-25),75,15.9,6.1,3.1,1.5,0.7,0.3,1,1.41,1,0.472,0.667
+Jarace Walker,Pacers,PF,Projection (2025-26),74,18.3,7,3.5,1.7,0.8,0.4,1.2,1.42,1.1,0.469,0.676
+Moses Moody,Warriors,SF,Last Season (2024-25),74,22.3,9.8,2.6,1.3,0.8,0.4,0.7,1.78,1.7,0.433,0.797
+Moses Moody,Warriors,SF,Projection (2025-26),71,20.6,9,2.6,1.2,0.7,0.4,0.7,1.7,1.5,0.44,0.789
+Walter Clayton Jr.,Jazz,PG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Walter Clayton Jr.,Jazz,PG,Projection (2025-26),72,22.1,9.6,1.4,2.8,0.9,0.3,1.8,1.55,0.4,0.448,0.861
+Jamal Shead,Raptors,PG,Last Season (2024-25),75,19.5,7.1,1.5,4.2,0.8,0.1,1.6,2.7,1,0.405,0.768
+Jamal Shead,Raptors,PG,Projection (2025-26),73,19.5,7.1,1.5,4.2,0.8,0.1,1.6,2.62,1,0.405,0.758
+Jalen Wilson,Nets,PF,Last Season (2024-25),79,25.7,9.5,3.4,1.8,0.5,0.1,1,1.84,1.5,0.397,0.818
+Jalen Wilson,Nets,PF,Projection (2025-26),76,25.1,9.2,3.4,1.8,0.5,0.1,1,1.8,1.5,0.398,0.816
+Jaylin Williams,Thunder,C,Last Season (2024-25),47,16.7,5.9,5.6,2.6,0.5,0.6,0.7,3.43,1.3,0.439,0.767
+Jaylin Williams,Thunder,C,Projection (2025-26),64,16.3,5.7,5.2,2.4,0.5,0.6,0.7,3.42,1.2,0.438,0.756
+Dalano Banton,UNK,F,Last Season (2024-25),67,16.8,8.3,2,2.4,0.6,0.5,1.3,1.86,1.1,0.391,0.728
+Dalano Banton,UNK,F,Projection (2025-26),71,17.7,8.9,2.2,2.5,0.7,0.5,1.3,1.93,1.1,0.393,0.732
+Jordan Goodwin,Suns,SG,Last Season (2024-25),29,18.7,5.6,3.9,1.4,1,0.4,0.9,1.62,0.9,0.438,0.818
+Jordan Goodwin,Suns,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Jordan Hawkins,Pelicans,SG,Last Season (2024-25),56,23.6,10.8,2.8,1.2,0.5,0.4,1,1.14,2,0.372,0.816
+Jordan Hawkins,Pelicans,SG,Projection (2025-26),72,23.9,10.8,2.9,1.2,0.5,0.4,1,1.19,2,0.374,0.82
+Jonathan Isaac,Magic,PF,Last Season (2024-25),71,15.4,5.4,4.4,0.6,0.9,1.1,0.5,1.21,0.5,0.414,0.682
+Jonathan Isaac,Magic,PF,Projection (2025-26),70,15.4,5.5,4.4,0.6,0.9,1.1,0.5,1.2,0.6,0.422,0.686
+Jake LaRavia,Lakers,PF,Last Season (2024-25),66,20.5,6.9,3.9,2.4,0.9,0.3,1.3,1.84,0.9,0.475,0.678
+Jake LaRavia,Lakers,PF,Projection (2025-26),68,20.4,7.1,3.9,2.3,0.9,0.3,1.3,1.77,0.9,0.467,0.697
+Richaun Holmes,UNK,F,Last Season (2024-25),31,17.2,7.4,5.7,1.4,0.3,0.7,0.7,2,0,0.647,0.833
+Richaun Holmes,UNK,F,Projection (2025-26),65,16.2,6.8,5.3,1.2,0.3,0.7,0.6,2,0,0.637,0.82
+Derrick Jones Jr.,Clippers,SF,Last Season (2024-25),77,24.3,10.1,3.4,0.8,1,0.4,0.9,0.91,1,0.526,0.703
+Derrick Jones Jr.,Clippers,SF,Projection (2025-26),76,19.1,7.7,2.7,0.7,0.7,0.4,0.7,1,0.8,0.517,0.707
+Jaylen Nowell,Wizards,SG,Last Season (2024-25),8,21,8.4,2.5,2.3,0.1,0.5,1,2.25,1,0.356,0.636
+Jaylen Nowell,Wizards,SG,Projection (2025-26),62,19.8,11.2,2.7,2.1,0.7,0.1,1,2.1,1.1,0.448,0.778
+Scotty Pippen Jr.,Grizzlies,SG,Last Season (2024-25),79,21.3,9.9,3.3,4.4,1.3,0.4,1.7,2.51,1.1,0.48,0.713
+Scotty Pippen Jr.,Grizzlies,SG,Projection (2025-26),73,22.8,10.6,3.5,4.7,1.4,0.4,1.9,2.47,1.2,0.481,0.714
+Mo Bamba,UNK,F,Last Season (2024-25),32,12.9,4.3,4.5,0.6,0.3,1,0.6,0.9,0.5,0.464,0.704
+Mo Bamba,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Mouhamed Gueye,Hawks,PF,Last Season (2024-25),33,16.1,6,4.2,0.8,0.8,1,0.5,1.8,0.6,0.421,0.762
+Mouhamed Gueye,Hawks,PF,Projection (2025-26),66,15.9,5.9,4.2,0.8,0.8,1,0.4,2.04,0.6,0.418,0.767
+Zach Collins,Bulls,PF,Last Season (2024-25),64,15.3,6.4,4.5,1.7,0.5,0.5,0.9,1.85,0.5,0.507,0.885
+Zach Collins,Bulls,PF,Projection (2025-26),62,17.5,7.9,4.9,2.1,0.5,0.5,1.3,1.6,0.6,0.5,0.828
+Tristan Vukcevic,Wizards,C,Last Season (2024-25),35,14.6,9.4,3.7,1.1,0.3,0.7,1.2,0.93,1.1,0.496,0.776
+Tristan Vukcevic,Wizards,C,Projection (2025-26),63,15.5,10,3.9,1.2,0.3,0.7,1.3,0.93,1.2,0.496,0.778
+Precious Achiuwa,UNK,F,Last Season (2024-25),57,20.5,6.6,5.6,1,0.8,0.7,0.8,1.22,0.2,0.502,0.594
+Precious Achiuwa,UNK,F,Projection (2025-26),60,20.9,7.1,5.8,1,0.8,0.8,0.9,1.11,0.3,0.5,0.615
+Ben Simmons,UNK,F,Last Season (2024-25),51,21.9,5,4.7,5.6,0.7,0.5,2,2.79,0,0.52,0.727
+Ben Simmons,UNK,F,Projection (2025-26),51,22.1,5.1,4.8,5.6,0.8,0.5,2,2.8,0,0.522,0.694
+Ja'Kobe Walter,Raptors,SG,Last Season (2024-25),52,21.2,8.6,3.1,1.6,0.8,0.2,1,1.62,1.3,0.405,0.795
+Ja'Kobe Walter,Raptors,SG,Projection (2025-26),69,21.2,8.6,3.1,1.6,0.8,0.2,1,1.59,1.3,0.405,0.8
+Moussa Diabate,Hornets,C,Last Season (2024-25),71,17.5,5.7,6.2,0.8,0.6,0.6,0.9,0.92,0,0.596,0.595
+Moussa Diabate,Hornets,C,Projection (2025-26),69,17.4,5.6,6.1,0.8,0.6,0.6,0.9,0.89,0,0.595,0.6
+GG Jackson,Grizzlies,PF,Last Season (2024-25),29,15.8,7.2,3.2,1,0.4,0.2,1.1,0.94,1.1,0.372,0.725
+GG Jackson,Grizzlies,PF,Projection (2025-26),62,23.8,11.4,4.5,1.4,0.6,0.3,1.5,0.94,1.7,0.384,0.734
+Cameron Payne,UNK,F,Last Season (2024-25),72,15.1,6.9,1.4,2.8,0.5,0.2,0.7,3.9,1.3,0.401,0.907
+Cameron Payne,UNK,F,Projection (2025-26),72,15.6,7.2,1.5,2.8,0.5,0.2,0.8,3.48,1.3,0.41,0.879
+Josh Green,Hornets,SF,Last Season (2024-25),68,27.8,7.4,2.5,1.6,1.1,0.2,1,1.54,1.4,0.428,0.681
+Josh Green,Hornets,SF,Projection (2025-26),67,27.6,7.6,2.6,1.7,1,0.2,1,1.7,1.4,0.439,0.676
+Sam Merrill,Cavaliers,SG,Last Season (2024-25),71,19.8,7.2,2.2,1.5,0.7,0.2,0.5,3.09,1.9,0.406,0.966
+Sam Merrill,Cavaliers,SG,Projection (2025-26),69,19.4,7.3,2.2,1.6,0.7,0.2,0.5,3.14,2,0.404,0.929
+Yanic Konan Niederhauser,Clippers,C,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Yanic Konan Niederhauser,Clippers,C,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Jaxson Hayes,Lakers,C,Last Season (2024-25),56,19.6,6.8,4.8,1,0.6,0.9,0.8,1.35,0,0.722,0.622
+Jaxson Hayes,Lakers,C,Projection (2025-26),65,17.6,6.1,4.3,0.9,0.5,0.8,0.7,1.28,0,0.714,0.625
+Rasheer Fleming,Suns,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Rasheer Fleming,Suns,PF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Dorian Finney-Smith,Rockets,SF,Last Season (2024-25),63,28.9,8.7,3.9,1.4,0.9,0.4,0.9,1.61,2,0.448,0.667
+Dorian Finney-Smith,Rockets,SF,Projection (2025-26),64,24.6,7.3,3.5,1.2,0.8,0.4,0.8,1.51,1.6,0.435,0.684
+Eric Gordon,76ers,SF,Last Season (2024-25),39,19.7,6.8,1.2,1.7,0.7,0.3,0.7,2.32,1.4,0.426,0.75
+Eric Gordon,76ers,SF,Projection (2025-26),63,23.3,8.8,1.5,1.9,0.7,0.4,0.9,2.11,1.7,0.437,0.78
+Sion James,Hornets,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Sion James,Hornets,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Ryan Kalkbrenner,Hornets,C,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Ryan Kalkbrenner,Hornets,C,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+KJ Martin,Jazz,SF,Last Season (2024-25),43,21.1,6.4,2.9,1.1,0.4,0.5,0.6,2,0.3,0.552,0.787
+KJ Martin,Jazz,SF,Projection (2025-26),71,21.2,7.2,3.3,1.1,0.4,0.4,0.6,1.81,0.4,0.556,0.739
+Adou Thiero,Lakers,SF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Adou Thiero,Lakers,SF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Trey Lyles,UNK,F,Last Season (2024-25),69,19.6,6.5,4.6,1.2,0.6,0.3,0.6,2.1,1.2,0.42,0.7
+Trey Lyles,UNK,F,Projection (2025-26),68,19.3,6.7,4.5,1.2,0.5,0.3,0.6,2,1.2,0.425,0.72
+Malik Beasley,UNK,F,Last Season (2024-25),82,27.9,16.3,2.6,1.7,0.9,0.1,1,1.67,3.9,0.43,0.679
+Malik Beasley,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Noah Clowney,Nets,PF,Last Season (2024-25),46,22.7,9.1,3.9,0.9,0.5,0.5,1,0.87,1.9,0.358,0.838
+Noah Clowney,Nets,PF,Projection (2025-26),66,22.4,9,3.9,0.9,0.5,0.5,1,0.89,1.8,0.363,0.83
+Isaac Okoro,Bulls,SG,Last Season (2024-25),55,19.2,6.1,2.4,1.2,0.6,0.3,0.4,2.96,1,0.464,0.717
+Isaac Okoro,Bulls,SG,Projection (2025-26),66,21.4,6.9,2.5,1.4,0.7,0.4,0.5,2.79,1,0.474,0.709
+Chaz Lanier,Pistons,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Chaz Lanier,Pistons,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Simone Fontecchio,Heat,SF,Last Season (2024-25),75,16.5,5.9,2.9,0.9,0.4,0.2,0.7,1.23,1,0.402,0.833
+Simone Fontecchio,Heat,SF,Projection (2025-26),75,19.3,7.3,3.2,1.1,0.5,0.2,0.8,1.38,1.3,0.416,0.833
+Kam Jones,Pacers,PG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Kam Jones,Pacers,PG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Ben Sheppard,Pacers,SG,Last Season (2024-25),63,19.5,5.3,2.8,1.3,0.6,0.2,0.3,3.86,1.1,0.418,0.889
+Ben Sheppard,Pacers,SG,Projection (2025-26),67,22.8,6.2,3.2,1.6,0.7,0.2,0.4,3.96,1.3,0.417,0.882
+Alijah Martin,Raptors,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Alijah Martin,Raptors,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Kenrich Williams,Thunder,SF,Last Season (2024-25),69,16.4,6.3,3.5,1.4,0.6,0.1,0.6,2.49,1,0.483,0.718
+Kenrich Williams,Thunder,SF,Projection (2025-26),71,16.5,6.2,3.5,1.4,0.6,0.1,0.6,2.3,0.9,0.483,0.694
+Micah Peavy,Pelicans,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Micah Peavy,Pelicans,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Dean Wade,Cavaliers,PF,Last Season (2024-25),59,21.3,5.4,4.2,1.3,0.7,0.3,0.4,3.45,1.4,0.413,0.533
+Dean Wade,Cavaliers,PF,Projection (2025-26),65,21.2,5.4,4.2,1.2,0.7,0.4,0.4,3,1.3,0.411,0.545
+Maxime Raynaud,Kings,C,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Maxime Raynaud,Kings,C,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Paul Reed,Pistons,PF,Last Season (2024-25),45,9.8,4.1,2.7,1,0.9,0.6,0.6,1.69,0.2,0.507,0.762
+Paul Reed,Pistons,PF,Projection (2025-26),66,12.8,5,3.8,1,0.8,0.7,0.7,1.43,0.2,0.529,0.746
+Jayson Tatum,Celtics,SF,Last Season (2024-25),72,36.4,26.8,8.7,6,1.1,0.5,2.9,2.06,3.5,0.452,0.814
+Jayson Tatum,Celtics,SF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Julian Strawther,Nuggets,SF,Last Season (2024-25),65,21.3,9,2.2,1.3,0.6,0.2,0.9,1.46,1.4,0.432,0.822
+Julian Strawther,Nuggets,SF,Projection (2025-26),69,20.5,8.6,2.1,1.2,0.6,0.2,0.8,1.51,1.4,0.429,0.811
+Damian Lillard,Trail Blazers,PG,Last Season (2024-25),58,36.1,24.9,4.7,7.1,1.2,0.2,2.8,2.53,3.4,0.448,0.921
+Damian Lillard,Trail Blazers,PG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Jeremiah Robinson-Earl,UNK,F,Last Season (2024-25),66,18.8,6.3,4.8,1.3,0.6,0.1,0.8,1.73,0.8,0.455,0.836
+Jeremiah Robinson-Earl,UNK,F,Projection (2025-26),67,18.9,6.4,4.8,1.3,0.6,0.1,0.8,1.61,0.9,0.456,0.833
+Liam McNeeley,Hornets,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Liam McNeeley,Hornets,SG,Projection (2025-26),69,15.7,6.6,4.1,1.7,0.5,0.2,1.1,1.54,0.3,0.477,0.855
+Jamir Watkins,Wizards,SF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Jamir Watkins,Wizards,SF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Jarred Vanderbilt,Lakers,PF,Last Season (2024-25),36,16.1,4.1,5.1,1.1,1,0.3,0.8,1.41,0.3,0.488,0.556
+Jarred Vanderbilt,Lakers,PF,Projection (2025-26),61,18,5,5.5,1.4,1,0.3,0.9,1.55,0.3,0.508,0.603
+Brooks Barnhizer,Thunder,SF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Brooks Barnhizer,Thunder,SF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Dante Exum,Mavericks,SG,Last Season (2024-25),20,18.6,8.7,1.7,2.8,0.6,0.2,1.1,2.55,1.2,0.478,0.742
+Dante Exum,Mavericks,SG,Projection (2025-26),58,18.9,8.5,1.9,2.8,0.6,0.1,1.1,2.53,1.1,0.491,0.747
+Thomas Bryant,Cavaliers,C,Last Season (2024-25),66,14.6,6.5,3.8,0.8,0.4,0.6,0.5,1.77,0.7,0.508,0.859
+Thomas Bryant,Cavaliers,C,Projection (2025-26),63,14.6,6.6,3.9,0.8,0.4,0.6,0.5,1.56,0.7,0.518,0.841
+Amari Williams,Celtics,C,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Amari Williams,Celtics,C,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Gabe Vincent,Lakers,PG,Last Season (2024-25),72,21.2,6.4,1.3,1.4,0.7,0.2,0.6,2.39,1.5,0.4,0.714
+Gabe Vincent,Lakers,PG,Projection (2025-26),72,21.7,6.7,1.4,1.5,0.7,0.2,0.6,2.51,1.5,0.401,0.759
+Kasparas Jakucionis,Heat,PG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Kasparas Jakucionis,Heat,PG,Projection (2025-26),72,13.7,5.3,2.4,2.1,0.7,0.3,0.9,2.32,0.3,0.447,0.765
+Javon Small,Grizzlies,PG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Javon Small,Grizzlies,PG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Tyrese Proctor,Cavaliers,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Tyrese Proctor,Cavaliers,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Marcus Sasser,Pistons,PG,Last Season (2024-25),57,14.2,6.6,1.2,2.3,0.6,0.1,0.9,2.46,1,0.463,0.843
+Marcus Sasser,Pistons,PG,Projection (2025-26),66,15.3,7,1.3,2.6,0.6,0.1,1,2.61,1.1,0.452,0.864
+Kyle Lowry,76ers,PG,Last Season (2024-25),35,18.9,3.9,1.9,2.7,0.9,0.3,0.6,4.57,0.8,0.35,0.818
+Kyle Lowry,76ers,PG,Projection (2025-26),57,21.2,5.1,2.3,3.1,1,0.3,0.8,3.85,1,0.377,0.825
+Kobe Sanders,Clippers,SF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Kobe Sanders,Clippers,SF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Vince Williams Jr.,Grizzlies,PG,Last Season (2024-25),27,18.5,6.6,3.6,2,0.4,0.3,1.2,1.67,1,0.401,0.792
+Vince Williams Jr.,Grizzlies,PG,Projection (2025-26),60,20.1,7.3,4,2.3,0.5,0.3,1.3,1.77,1.1,0.409,0.792
+Nick Smith Jr.,Lakers,SG,Last Season (2024-25),60,22.8,9.9,2.1,2.4,0.3,0.1,1.4,1.77,1.7,0.391,0.935
+Nick Smith Jr.,Lakers,SG,Projection (2025-26),64,22.1,9.5,2.1,2.3,0.3,0.1,1.3,1.77,1.7,0.39,0.933
+John Tonje,Jazz,SF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+John Tonje,Jazz,SF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Charles Bassey,UNK,F,Last Season (2024-25),36,10.5,4.4,4.2,0.5,0.4,0.8,0.6,0.74,0,0.581,0.636
+Charles Bassey,UNK,F,Projection (2025-26),64,11.5,4.7,4.6,0.6,0.4,0.9,0.7,0.84,0,0.585,0.641
+Pat Connaughton,Hornets,SF,Last Season (2024-25),41,14.8,5.3,2.7,1.7,0.2,0.3,0.6,2.92,0.6,0.469,0.774
+Pat Connaughton,Hornets,SF,Projection (2025-26),66,18.1,5.6,3.1,1.8,0.4,0.3,0.6,2.97,0.9,0.445,0.761
+Taelon Peter,Pacers,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Taelon Peter,Pacers,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Gary Payton II,Warriors,SG,Last Season (2024-25),62,14.9,6.5,3,1.3,0.8,0.3,0.6,2.13,0.5,0.574,0.711
+Gary Payton II,Warriors,SG,Projection (2025-26),58,15,6.3,3,1.3,0.8,0.3,0.6,2.14,0.5,0.571,0.714
+Lachlan Olbrich,Bulls,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Lachlan Olbrich,Bulls,PF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Will Richard,Warriors,PF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Will Richard,Warriors,PF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Nicolas Batum,Clippers,PF,Last Season (2024-25),78,17.5,4,2.8,1.1,0.7,0.5,0.4,2.47,1.1,0.437,0.81
+Nicolas Batum,Clippers,PF,Projection (2025-26),76,15.9,3.8,2.6,1,0.6,0.4,0.4,2.53,1,0.436,0.783
+Drew Eubanks,Kings,C,Last Season (2024-25),61,12.2,4.6,3.7,0.9,0.2,0.6,0.7,1.32,0,0.593,0.662
+Drew Eubanks,Kings,C,Projection (2025-26),66,13.9,4.8,4,0.9,0.3,0.8,0.7,1.28,0,0.601,0.684
+Max Shulga,Celtics,SG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Max Shulga,Celtics,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Johnny Furphy,Pacers,SG,Last Season (2024-25),50,7.7,2.1,1.4,0.4,0.4,0.2,0.2,1.58,0.3,0.38,0.818
+Johnny Furphy,Pacers,SG,Projection (2025-26),69,16.7,4.5,3.1,0.8,0.8,0.5,0.5,1.57,0.7,0.38,0.812
+Baylor Scheierman,Celtics,SG,Last Season (2024-25),31,12.4,3.6,2.1,1.1,0.5,0.1,0.4,2.75,0.8,0.355,0.75
+Baylor Scheierman,Celtics,SG,Projection (2025-26),69,16.5,5.1,2.8,1.4,0.7,0.1,0.5,2.77,1.2,0.38,0.743
+Jahmai Mashack,UNK,F,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Jahmai Mashack,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Marvin Bagley III,Wizards,C,Last Season (2024-25),31,8.6,4.4,2.7,0.4,0.3,0.3,0.4,0.92,0.1,0.519,0.657
+Marvin Bagley III,Wizards,C,Projection (2025-26),61,13.9,7.2,4.2,0.6,0.4,0.4,0.7,0.86,0.2,0.536,0.692
+Lonnie Walker IV,UNK,F,Last Season (2024-25),20,24,12.4,3.2,2.5,0.5,0.3,1.3,2,2.3,0.42,0.8
+Lonnie Walker IV,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Torrey Craig,UNK,F,Last Season (2024-25),26,12,4.2,2.8,0.7,0.3,0.5,0.3,2.13,0.9,0.422,0.667
+Torrey Craig,UNK,F,Projection (2025-26),64,16.2,5.2,3.6,0.9,0.4,0.5,0.5,1.81,1.1,0.436,0.688
+Garrison Mathews,UNK,F,Last Season (2024-25),47,17.7,7.5,1.9,1.3,0.6,0.3,0.7,1.94,1.8,0.397,0.821
+Garrison Mathews,UNK,F,Projection (2025-26),66,16.7,6.7,1.7,1,0.5,0.3,0.5,2,1.6,0.407,0.826
+Daniel Theis,UNK,F,Last Season (2024-25),38,16.4,4.3,4.3,1.6,0.5,0.5,0.7,2.4,0.2,0.473,0.838
+Daniel Theis,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Kris Murray,Trail Blazers,PF,Last Season (2024-25),69,15.1,4.2,2.6,1,0.5,0.2,0.6,1.58,0.4,0.419,0.456
+Kris Murray,Trail Blazers,PF,Projection (2025-26),74,17.1,4.8,3,1.1,0.6,0.3,0.7,1.56,0.5,0.415,0.493
+Kevin Love,Jazz,C,Last Season (2024-25),23,10.9,5.3,4.1,1,0.7,0.2,0.6,1.57,1,0.357,0.696
+Kevin Love,Jazz,C,Projection (2025-26),55,13.9,6.6,5,1.4,0.5,0.2,0.8,1.75,1.3,0.382,0.764
+Oso Ighodaro,Suns,PF,Last Season (2024-25),61,17.1,4.2,3.6,1.2,0.5,0.5,0.6,1.82,0,0.604,0.58
+Oso Ighodaro,Suns,PF,Projection (2025-26),62,17.5,4.2,3.7,1.2,0.5,0.5,0.7,1.72,0,0.604,0.58
+Alec Burks,UNK,F,Last Season (2024-25),49,17.7,7.3,2.5,1.1,0.6,0.1,0.6,1.9,1.8,0.424,0.776
+Alec Burks,UNK,F,Projection (2025-26),53,18,8.3,2.5,1.2,0.5,0.2,0.7,1.73,1.8,0.406,0.812
+Malaki Branham,Wizards,SG,Last Season (2024-25),47,9.1,5,1.1,0.8,0.2,0,0.7,1.12,0.7,0.458,0.818
+Malaki Branham,Wizards,SG,Projection (2025-26),69,14.9,7.2,1.6,1.4,0.3,0.1,1,1.41,1,0.444,0.836
+James Wiseman,Pacers,C,Last Season (2024-25),1,5,6,1,0,0,0,0,0,0,0.5,1
+James Wiseman,Pacers,C,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+John Konchar,Grizzlies,SF,Last Season (2024-25),46,12.1,2.4,3.3,0.9,0.7,0.3,0.3,2.63,0.5,0.451,0.875
+John Konchar,Grizzlies,SF,Projection (2025-26),62,14.4,3,3.6,1.1,0.7,0.4,0.4,2.72,0.6,0.439,0.842
+Taylor Hendricks,Jazz,PF,Last Season (2024-25),3,25,4.7,5,0.7,1.7,1.3,0.7,1,1,0.222,0.75
+Taylor Hendricks,Jazz,PF,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Xavier Tillman,Celtics,C,Last Season (2024-25),33,7,1,1.3,0.2,0.3,0.2,0.4,0.5,0.2,0.245,0.75
+Xavier Tillman,Celtics,C,Projection (2025-26),68,15.3,3.8,3.3,0.9,0.8,0.4,0.7,1.27,0.2,0.408,0.542
+Jase Richardson,Magic,PG,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Jase Richardson,Magic,PG,Projection (2025-26),68,18.9,6.2,2.1,1.5,0.5,0.2,1.4,1.07,0.4,0.489,0.833
+Aaron Holiday,Rockets,PG,Last Season (2024-25),62,12.8,5.5,1.3,1.3,0.3,0.2,0.6,2.24,1.2,0.437,0.829
+Aaron Holiday,Rockets,PG,Projection (2025-26),65,13.7,5.6,1.3,1.5,0.4,0.2,0.6,2.51,1.1,0.437,0.848
+Julian Phillips,Bulls,SF,Last Season (2024-25),79,14.2,4.6,2.1,0.5,0.5,0.3,0.3,1.44,0.6,0.446,0.789
+Julian Phillips,Bulls,SF,Projection (2025-26),75,13.9,4.5,2.1,0.5,0.5,0.2,0.3,1.65,0.6,0.445,0.779
+Jaden Hardy,Mavericks,SG,Last Season (2024-25),57,15.9,8.7,1.6,1.4,0.5,0.1,1.4,0.99,1.3,0.435,0.698
+Jaden Hardy,Mavericks,SG,Projection (2025-26),60,15.3,8.4,1.6,1.4,0.4,0.1,1.3,1.08,1.3,0.43,0.714
+Dalen Terry,Bulls,SG,Last Season (2024-25),73,13.5,4.5,1.7,1.3,0.6,0.2,0.7,1.83,0.5,0.448,0.71
+Dalen Terry,Bulls,SG,Projection (2025-26),70,13.1,4.3,1.7,1.3,0.6,0.2,0.7,1.86,0.5,0.449,0.698
+Jevon Carter,Bulls,PG,Last Season (2024-25),36,8.9,4.3,1.1,1.1,0.4,0.1,0.3,3.64,1,0.377,0.8
+Jevon Carter,Bulls,PG,Projection (2025-26),65,12.7,5.2,1.2,1.4,0.5,0.2,0.5,2.76,1.1,0.389,0.75
+Jalen Pickett,Nuggets,PG,Last Season (2024-25),49,13.5,4.1,1.4,2.2,0.4,0.1,0.5,4.46,0.8,0.428,0.75
+Jalen Pickett,Nuggets,PG,Projection (2025-26),63,13,3.9,1.4,2.1,0.4,0.1,0.5,4.13,0.8,0.425,0.692
+Cody Williams,Jazz,SG,Last Season (2024-25),50,21.1,4.6,2.3,1.2,0.5,0.3,0.9,1.34,0.7,0.323,0.725
+Cody Williams,Jazz,SG,Projection (2025-26),68,22.8,5,2.4,1.3,0.5,0.3,1,1.29,0.8,0.324,0.721
+Josh Okogie,Rockets,SG,Last Season (2024-25),40,15.7,7.1,2.8,0.8,1.2,0.5,0.8,1.06,0.8,0.443,0.741
+Josh Okogie,Rockets,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Vasilije Micic,UNK,F,Last Season (2024-25),41,19.2,6.6,2.2,3.1,0.4,0,1.9,1.66,1.1,0.348,0.829
+Vasilije Micic,UNK,F,Projection (2025-26),43,23.9,8.3,2.6,4.1,0.5,0,2.3,1.78,1.3,0.36,0.821
+Gary Harris,Bucks,SG,Last Season (2024-25),48,14.8,3,1.3,0.6,0.5,0.3,0.4,1.76,0.8,0.383,0.583
+Gary Harris,Bucks,SG,Projection (2025-26),68,16.3,3.7,1.4,0.8,0.6,0.3,0.4,2,0.9,0.402,0.65
+Maxi Kleber,Lakers,PF,Last Season (2024-25),34,18.7,3,2.8,1.3,0.3,0.5,0.7,1.87,0.4,0.385,0.762
+Maxi Kleber,Lakers,PF,Projection (2025-26),62,19.3,3.4,2.9,1.3,0.3,0.5,0.7,1.88,0.5,0.398,0.744
+Andre Jackson Jr.,Bucks,SF,Last Season (2024-25),67,14.6,3.4,2.7,1.2,0.5,0.2,0.9,1.43,0.4,0.477,0.5
+Andre Jackson Jr.,Bucks,SF,Projection (2025-26),66,14.2,3.3,2.7,1.2,0.5,0.2,0.8,1.49,0.4,0.476,0.5
+Josh Richardson,UNK,F,Last Season (2024-25),8,18.6,4,1.5,1.5,1,0.1,1,1.5,0.8,0.289,1
+Josh Richardson,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Steven Adams,Rockets,C,Last Season (2024-25),58,13.7,3.9,5.6,1.1,0.4,0.5,0.9,1.22,0,0.545,0.462
+Steven Adams,Rockets,C,Projection (2025-26),57,12.1,3.5,5,1,0.3,0.4,0.8,1.24,0,0.547,0.45
+Bol Bol,UNK,F,Last Season (2024-25),36,12.5,6.8,2.9,0.6,0.3,0.7,0.6,1.1,0.9,0.525,0.769
+Bol Bol,UNK,F,Projection (2025-26),40,13.9,7,3.4,0.7,0.3,0.8,0.7,1,0.8,0.534,0.781
+Dwight Powell,Mavericks,C,Last Season (2024-25),55,10,2.1,2.1,1,0.3,0.4,0.3,3.06,0,0.689,0.651
+Dwight Powell,Mavericks,C,Projection (2025-26),59,11.9,2.9,2.7,1.1,0.4,0.4,0.4,2.71,0,0.697,0.677
+Caleb Houstan,Hawks,SF,Last Season (2024-25),58,13.6,4.1,1.3,0.6,0.4,0.1,0.2,2.69,1.1,0.421,0.882
+Caleb Houstan,Hawks,SF,Projection (2025-26),69,13.7,4.1,1.3,0.6,0.4,0.1,0.2,2.93,1.1,0.412,0.857
+Jericho Sims,Bucks,C,Last Season (2024-25),53,11.9,1.8,3.7,0.6,0.2,0.4,0.6,1,0,0.634,0.615
+Jericho Sims,Bucks,C,Projection (2025-26),67,12.2,2,3.7,0.6,0.2,0.4,0.6,1,0,0.649,0.65
+Talen Horton-Tucker,UNK,F,Last Season (2024-25),58,12.4,6.5,1.7,1.4,0.4,0.2,0.7,2.08,0.7,0.457,0.735
+Talen Horton-Tucker,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Dariq Whitehead,UNK,F,Last Season (2024-25),20,12.3,5.7,1.5,0.6,0.3,0.1,0.8,0.8,1.7,0.406,0.6
+Dariq Whitehead,UNK,F,Projection (2025-26),62,12.3,5.7,1.5,0.6,0.3,0.1,0.8,0.74,1.6,0.406,0.579
+Jae'Sean Tate,Rockets,SF,Last Season (2024-25),52,11.3,3.6,2.3,0.9,0.5,0.1,0.4,2.14,0.3,0.473,0.681
+Jae'Sean Tate,Rockets,SF,Projection (2025-26),54,12.8,4,2.5,1,0.5,0.2,0.5,2,0.3,0.474,0.673
+Olivier-Maxence Prosper,Grizzlies,PF,Last Season (2024-25),52,11.2,3.9,2.4,0.8,0.5,0.1,0.3,2.86,0.2,0.402,0.645
+Olivier-Maxence Prosper,Grizzlies,PF,Projection (2025-26),63,11,3.8,2.4,0.8,0.5,0.1,0.3,2.63,0.2,0.399,0.648
+Delon Wright,UNK,F,Last Season (2024-25),40,15.9,3.1,1.7,1.9,0.9,0.3,0.6,3.5,0.5,0.344,0.6
+Delon Wright,UNK,F,Projection (2025-26),41,16.4,3.5,1.8,2.1,1,0.3,0.5,4.1,0.5,0.361,0.655
+Bronny James,Lakers,PG,Last Season (2024-25),27,6.8,2.3,0.7,0.8,0.3,0.1,0.5,1.69,0.3,0.313,0.786
+Bronny James,Lakers,PG,Projection (2025-26),62,11.9,4,1.2,1.4,0.6,0.2,0.8,1.74,0.6,0.311,0.786
+Jett Howard,Magic,SG,Last Season (2024-25),60,11.7,4.5,1.2,0.7,0.2,0.2,0.6,1.22,0.9,0.374,0.696
+Jett Howard,Magic,SG,Projection (2025-26),68,11.7,4.5,1.2,0.7,0.2,0.2,0.6,1.17,0.9,0.375,0.704
+Joe Ingles,Timberwolves,SF,Last Season (2024-25),19,6.1,0.8,0.6,1.2,0.1,0,0.5,2.56,0.2,0.261,0
+Joe Ingles,Timberwolves,SF,Projection (2025-26),56,12.3,2.9,1.4,2.2,0.4,0,0.8,2.73,0.7,0.393,0.824
+Jordan McLaughlin,Spurs,PG,Last Season (2024-25),46,6.8,2.1,0.7,1.1,0.3,0,0.3,3.19,0.4,0.431,0.773
+Jordan McLaughlin,Spurs,PG,Projection (2025-26),67,8.3,2.6,0.8,1.4,0.4,0,0.4,3.48,0.5,0.441,0.765
+Landry Shamet,Knicks,SG,Last Season (2024-25),50,15.2,5.7,1.2,0.5,0.5,0,0.4,1.23,1.2,0.461,0.667
+Landry Shamet,Knicks,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Jeff Green,Rockets,PF,Last Season (2024-25),32,12.4,5.4,1.8,0.6,0.2,0.1,0.3,2.22,0.9,0.504,0.808
+Jeff Green,Rockets,PF,Projection (2025-26),42,14.5,6,2,0.8,0.2,0.2,0.4,2,0.8,0.481,0.8
+Garrett Temple,Raptors,SG,Last Season (2024-25),28,8.1,1.9,1,1.1,0.6,0.1,0.4,3.1,0.2,0.3,0.917
+Garrett Temple,Raptors,SG,Projection (2025-26),62,8.3,2.1,1.1,1.1,0.6,0.1,0.4,2.72,0.3,0.316,0.903
+Kobe Bufkin,UNK,F,Last Season (2024-25),10,12.3,5.3,2.1,1.7,0.3,0.2,0.8,2.13,0.4,0.383,0.722
+Kobe Bufkin,UNK,F,Projection (2025-26),41,12.1,5.1,2.1,1.7,0.3,0.2,0.7,2.41,0.4,0.378,0.702
+Rayan Rupert,Trail Blazers,SG,Last Season (2024-25),52,8.8,3,1.3,0.5,0.3,0.1,0.6,0.83,0.3,0.408,0.767
+Rayan Rupert,Trail Blazers,SG,Projection (2025-26),67,10.2,3.3,1.5,0.6,0.3,0.1,0.6,1,0.4,0.399,0.775
+Johni Broome,76ers,C,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Johni Broome,76ers,C,Projection (2025-26),55,6.9,1.5,1.4,0.4,0.3,0.7,0.3,1.29,0.1,0.541,0.591
+Jared Butler,UNK,F,Last Season (2024-25),60,17.4,9,1.8,3.7,0.7,0.2,1.3,2.75,1,0.448,0.824
+Jared Butler,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Dario Saric,Kings,PF,Last Season (2024-25),16,13.2,3.5,3.1,1.4,0.4,0.1,0.9,1.53,0.4,0.362,0.7
+Dario Saric,Kings,PF,Projection (2025-26),28,15.1,5.9,3.8,1.8,0.4,0.1,1.1,1.61,0.8,0.431,0.806
+Bones Hyland,Timberwolves,PG,Last Season (2024-25),24,10,6.2,1,1.3,0.8,0.2,1,1.28,1.3,0.398,0.885
+Bones Hyland,Timberwolves,PG,Projection (2025-26),27,11.6,6.9,1.2,1.7,0.7,0.2,1.1,1.53,1.4,0.396,0.867
+Justin Jackson,UNK,F,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Justin Jackson,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Jalen Slawson,UNK,F,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Jalen Slawson,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Hunter Tyson,Nuggets,SF,Last Season (2024-25),51,7.8,2.6,1.5,0.4,0.2,0.1,0.3,1.43,0.5,0.375,0.75
+Hunter Tyson,Nuggets,SF,Projection (2025-26),66,7.8,2.5,1.5,0.4,0.2,0.1,0.3,1.3,0.4,0.375,0.758
+Jordan Miller,Clippers,SF,Last Season (2024-25),37,11.3,4.1,1.6,0.9,0.5,0.1,0.7,1.31,0.2,0.433,0.8
+Jordan Miller,Clippers,SF,Projection (2025-26),37,11.3,4.1,1.6,0.9,0.5,0.1,0.7,1.27,0.2,0.436,0.818
+Jordan Walsh,Celtics,SF,Last Season (2024-25),52,7.7,1.6,1.3,0.4,0.2,0.2,0.3,1.12,0.3,0.361,0.583
+Jordan Walsh,Celtics,SF,Projection (2025-26),64,7.7,1.6,1.3,0.4,0.2,0.2,0.3,1.37,0.3,0.363,0.538
+Amir Coffey,Bucks,SG,Last Season (2024-25),72,24.3,9.7,2.2,1.1,0.6,0.1,0.6,1.71,1.4,0.471,0.891
+Amir Coffey,Bucks,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Chuma Okeke,UNK,F,Last Season (2024-25),9,21.8,5.9,5.2,1.7,0.6,0.4,0.3,5,1.2,0.5,0.667
+Chuma Okeke,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Sidy Cissoko,Trail Blazers,SG,Last Season (2024-25),22,5.2,1.5,1,0.7,0.1,0,0.5,1.36,0.1,0.433,0.333
+Sidy Cissoko,Trail Blazers,SG,Projection (2025-26),63,6.6,1.8,1.2,0.9,0.1,0.1,0.6,1.5,0.2,0.43,0.313
+Kobe Brown,Clippers,PF,Last Season (2024-25),40,6.8,1.9,1.6,0.6,0.2,0.1,0.3,2,0.2,0.458,0.714
+Kobe Brown,Clippers,PF,Projection (2025-26),40,7,2,1.6,0.6,0.2,0.1,0.3,2,0.2,0.458,0.75
+Koby Brea,Suns,SF,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Koby Brea,Suns,SF,Projection (2025-26),62,9.8,0.8,0.8,0.4,0.2,0.1,0.3,1.32,0.1,0.419,0.76
+Monte Morris,Pacers,PG,Last Season (2024-25),45,12.7,5.2,1.5,1.6,0.4,0.1,0.5,3.48,0.7,0.426,0.857
+Monte Morris,Pacers,PG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Leonard Miller,Timberwolves,SF,Last Season (2024-25),13,2.5,1.5,0.8,0,0.2,0.1,0.2,0,0,0.4,1
+Leonard Miller,Timberwolves,SF,Projection (2025-26),57,2.5,1.5,0.9,0,0.2,0.1,0.2,0,0,0.397,1
+Pacome Dadiet,Knicks,SF,Last Season (2024-25),18,6.2,1.7,1,0.3,0.2,0.1,0.2,1.25,0.3,0.323,0.667
+Pacome Dadiet,Knicks,SF,Projection (2025-26),18,6.2,1.7,1,0.3,0.2,0.1,0.2,1.25,0.3,0.323,0.8
+Tyrese Haliburton,Pacers,SG,Last Season (2024-25),73,33.6,18.6,3.5,9.2,1.4,0.7,1.6,5.61,3,0.473,0.851
+Tyrese Haliburton,Pacers,SG,Projection (2025-26),1,33.3,20,4,10,1,1,2,5,3,0.5,1
+Nassir Little,UNK,F,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Nassir Little,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Fred VanVleet,Rockets,PG,Last Season (2024-25),60,35.2,14.1,3.7,5.6,1.6,0.4,1.5,3.83,2.7,0.378,0.81
+Fred VanVleet,Rockets,PG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+DeAndre Jordan,UNK,F,Last Season (2024-25),56,12.3,3.7,5.1,0.9,0.3,0.5,0.7,1.33,0,0.65,0.422
+DeAndre Jordan,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Reggie Jackson,UNK,F,Last Season (2024-25),31,12.5,4.4,1.4,1.5,0.5,0.1,0.5,2.65,0.8,0.391,0.778
+Reggie Jackson,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Cory Joseph,UNK,F,Last Season (2024-25),50,12.2,3.5,1.5,1.4,0.5,0.1,0.4,4,0.8,0.403,0.778
+Cory Joseph,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Patty Mills,Clippers,SG,Last Season (2024-25),29,11.1,3.8,0.8,0.9,0.4,0.1,0.6,1.53,0.9,0.375,0.929
+Patty Mills,Clippers,SG,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Cam Reddish,UNK,F,Last Season (2024-25),33,17.8,3.2,2,0.7,1,0.3,0.4,1.83,0.4,0.404,0.615
+Cam Reddish,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+James Johnson,UNK,F,Last Season (2024-25),12,3.1,0.7,0.5,0.3,0,0.2,0.3,1,0,0.364,0
+James Johnson,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Seth Curry,UNK,F,Last Season (2024-25),68,15.6,6.5,1.7,0.9,0.4,0.1,0.5,1.88,1.2,0.478,0.846
+Seth Curry,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Devonte' Graham,UNK,F,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Devonte' Graham,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+Joshua Primo,UNK,F,Last Season (2024-25),,--,--,--,--,--,--,--,--,--,--,--
+Joshua Primo,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+P.J. Tucker,UNK,F,Last Season (2024-25),3,19.3,3,2.7,0,0.3,0.3,0.3,0,1,0.429,0
+P.J. Tucker,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
+PJ Dozier,UNK,F,Last Season (2024-25),9,4,0.8,0.6,0.6,0.1,0,0.1,5,0.2,0.667,0.167
+PJ Dozier,UNK,F,Projection (2025-26),,--,--,--,--,--,--,--,--,--,--,--
