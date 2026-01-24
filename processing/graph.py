@@ -4,13 +4,12 @@ import seaborn as sns
 from io import StringIO
 import numpy as np
 
-class NBAStatsAnalyzer:
+class stats_analyzer:
     def __init__(self):
         self.df = None
         self.available_players = []
         
     def load_data(self, file_content):
-
         try:
             self.df = pd.read_csv(StringIO(file_content))
             self.df = self.df[self.df['MIN'].notna() & (self.df['MIN'] != '')]
@@ -22,7 +21,7 @@ class NBAStatsAnalyzer:
             self.available_players = sorted(self.df['PLAYER_NAME'].unique())
             return True
         except Exception as e:
-            print(f"Error loading data: {e}")
+            print(f"error loading data: {e}")
             return False
     
     def _minutes_to_float(self, min_str):
@@ -61,7 +60,7 @@ class NBAStatsAnalyzer:
     def plot_player_metric(self, player_name, metric, metric_name):
         stats = self.get_player_stats(player_name, metric)
         if stats is None or stats.empty:
-            print(f"No data available for {player_name}")
+            print(f"no data for {player_name}")
             return
         
         plt.figure(figsize=(12, 6))
@@ -72,24 +71,24 @@ class NBAStatsAnalyzer:
         plt.plot(games, values, marker='o', linewidth=2, markersize=8)
         plt.fill_between(games, values, alpha=0.3)
         
-        plt.title(f'{player_name} - {metric_name} per Game', fontsize=16, fontweight='bold')
-        plt.xlabel('Game Number', fontsize=12)
+        plt.title(f'{player_name} - {metric_name} per game', fontsize=16, fontweight='bold')
+        plt.xlabel('game number', fontsize=12)
         plt.ylabel(metric_name, fontsize=12)
         plt.grid(True, alpha=0.3)
         
         avg_value = np.mean(values)
         plt.axhline(y=avg_value, color='red', linestyle='--', alpha=0.7, 
-                   label=f'Average: {avg_value:.1f}')
+                   label=f'average: {avg_value:.1f}')
         plt.legend()
         
         plt.tight_layout()
         plt.show()
         
-        print(f"\n{metric_name} Summary for {player_name}:")
-        print(f"Games Played: {len(stats)}")
-        print(f"Average: {avg_value:.1f}")
-        print(f"Highest: {np.max(values):.1f}")
-        print(f"Lowest: {np.min(values):.1f}")
+        print(f"\n{metric_name} summary for {player_name}:")
+        print(f"games played: {len(stats)}")
+        print(f"average: {avg_value:.1f}")
+        print(f"highest: {np.max(values):.1f}")
+        print(f"lowest: {np.min(values):.1f}")
     
     def compare_players(self, player_names, metric, metric_name):
         plt.figure(figsize=(14, 8))
@@ -101,8 +100,8 @@ class NBAStatsAnalyzer:
                 values = stats['Value'].values
                 plt.plot(games, values, marker='o', linewidth=2, markersize=6, label=player_name)
         
-        plt.title(f'Player Comparison - {metric_name}', fontsize=16, fontweight='bold')
-        plt.xlabel('Game Number', fontsize=12)
+        plt.title(f'player comparison - {metric_name}', fontsize=16, fontweight='bold')
+        plt.xlabel('game number', fontsize=12)
         plt.ylabel(metric_name, fontsize=12)
         plt.grid(True, alpha=0.3)
         plt.legend()
@@ -110,7 +109,7 @@ class NBAStatsAnalyzer:
         plt.show()
     
     def show_available_players(self):
-        print("\nAvailable Players:")
+        print("\navailable players:")
         for i, player in enumerate(self.available_players, 1):
             print(f"{i:2d}. {player}")
     
@@ -126,13 +125,13 @@ class NBAStatsAnalyzer:
         }).round(1)
         
         team_stats.columns = ['PPG', 'High Score', 'Games', 'RPG', 'APG', 'MPG']
-        print("\nTeam Player Averages:")
+        print("\nteam player averages:")
         print(team_stats.sort_values('PPG', ascending=False).head(20))
 
 def main():
-    analyzer = NBAStatsAnalyzer()
+    analyzer = stats_analyzer()
     
-    print("NBA Boxscore Analyzer")
+    print("nba boxscore analyzer")
     print("=" * 50)
     
     try:
@@ -143,80 +142,79 @@ def main():
             file_content = file.read()
     
     if analyzer.load_data(file_content):
-        print("Data loaded successfully!")
-        print(f"Total games: {analyzer.df['GAME_ID'].nunique()}")
-        print(f"Total player entries: {len(analyzer.df)}")
-        
+        print("data loaded")
+        print(f"total games: {analyzer.df['GAME_ID'].nunique()}")
+        print(f"total player entries: {len(analyzer.df)}")
         
         while True:
             print("\n" + "="*50)
-            print("NBA STATS ANALYZER MENU")
+            print("nba stats analyzer menu")
             print("="*50)
-            print("1. View Points per Game for a Player")
-            print("2. View Rebounds per Game for a Player")
-            print("3. View Assists per Game for a Player")
-            print("4. View Shooting Percentage for a Player")
-            print("5. View Minutes per Game for a Player")
-            print("6. Compare Multiple Players")
-            print("7. Show Available Players")
-            print("8. Show Team Summary")
-            print("9. Exit")
+            print("1. view points per game for a player")
+            print("2. view rebounds per game for a player")
+            print("3. view assists per game for a player")
+            print("4. view shooting percentage for a player")
+            print("5. view minutes per game for a player")
+            print("6. compare multiple players")
+            print("7. show available players")
+            print("8. show team summary")
+            print("9. exit")
             
-            choice = input("\nEnter your choice (1-9): ").strip()
+            choice = input("\nenter choice (1-9): ").strip()
             
             if choice == '1':
                 analyzer.show_available_players()
-                player = input("\nEnter player name: ").strip()
+                player = input("\nenter player name: ").strip()
                 if player in analyzer.available_players:
                     analyzer.plot_player_metric(player, 'PTS', 'Points')
                 else:
-                    print("Player not found!")
+                    print("player not found")
             
             elif choice == '2':
                 analyzer.show_available_players()
-                player = input("\nEnter player name: ").strip()
+                player = input("\nenter player name: ").strip()
                 if player in analyzer.available_players:
                     analyzer.plot_player_metric(player, 'REB', 'Rebounds')
                 else:
-                    print("Player not found!")
+                    print("player not found")
             
             elif choice == '3':
                 analyzer.show_available_players()
-                player = input("\nEnter player name: ").strip()
+                player = input("\nenter player name: ").strip()
                 if player in analyzer.available_players:
                     analyzer.plot_player_metric(player, 'AST', 'Assists')
                 else:
-                    print("Player not found!")
+                    print("player not found")
             
             elif choice == '4':
                 analyzer.show_available_players()
-                player = input("\nEnter player name: ").strip()
+                player = input("\nenter player name: ").strip()
                 if player in analyzer.available_players:
                     analyzer.plot_player_metric(player, 'FG_PCT', 'Field Goal %')
                 else:
-                    print("Player not found!")
+                    print("player not found")
             
             elif choice == '5':
                 analyzer.show_available_players()
-                player = input("\nEnter player name: ").strip()
+                player = input("\nenter player name: ").strip()
                 if player in analyzer.available_players:
                     analyzer.plot_player_metric(player, 'MIN', 'Minutes')
                 else:
-                    print("Player not found!")
+                    print("player not found")
             
             elif choice == '6':
                 analyzer.show_available_players()
-                players_input = input("\nEnter player names (comma-separated): ").strip()
+                players_input = input("\nenter player names (comma-separated): ").strip()
                 players = [p.strip() for p in players_input.split(',')]
                 
-                print("\nAvailable metrics:")
-                print("1. Points")
-                print("2. Rebounds") 
-                print("3. Assists")
-                print("4. Field Goal %")
-                print("5. Minutes")
+                print("\navailable metrics:")
+                print("1. points")
+                print("2. rebounds") 
+                print("3. assists")
+                print("4. field goal %")
+                print("5. minutes")
                 
-                metric_choice = input("Choose metric (1-5): ").strip()
+                metric_choice = input("choose metric (1-5): ").strip()
                 metrics = {'1': ('PTS', 'Points'), '2': ('REB', 'Rebounds'), 
                          '3': ('AST', 'Assists'), '4': ('FG_PCT', 'Field Goal %'),
                          '5': ('MIN', 'Minutes')}
@@ -225,7 +223,7 @@ def main():
                     metric, metric_name = metrics[metric_choice]
                     analyzer.compare_players(players, metric, metric_name)
                 else:
-                    print("Invalid metric choice!")
+                    print("invalid metric")
             
             elif choice == '7':
                 analyzer.show_available_players()
@@ -234,14 +232,15 @@ def main():
                 analyzer.show_team_summary()
             
             elif choice == '9':
-                print("Goodbye!")
+                print("goodbye")
                 break
             
             else:
-                print("Invalid choice! Please try again.")
+                print("invalid choice")
 
 if __name__ == "__main__":
     plt.style.use('default')
     sns.set_palette("husl")
     
     main()
+

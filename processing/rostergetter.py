@@ -5,9 +5,7 @@ import time
 import os
 
 def get_current_season_rosters(season):
-    """Fetch current season rosters for all teams using NBA API"""
-    
-    print(f"🏀 Fetching {season} NBA Rosters")
+    print(f"fetching {season} nba rosters")
     print("=" * 40)
     
     all_teams = teams.get_teams()
@@ -22,11 +20,10 @@ def get_current_season_rosters(season):
         team_name = team['full_name']
         
         try:
-            print(f"📋 Fetching {team_abbr} roster...", end=" ")
+            print(f"fetching {team_abbr} roster...", end=" ")
             
             time.sleep(0.6)
             
-        
             roster_data = commonteamroster.CommonTeamRoster(
                 team_id=team_id,
                 season=season
@@ -40,17 +37,17 @@ def get_current_season_rosters(season):
             
             all_rosters.append(roster_df)
             successful_teams += 1
-            print(f"✅ {len(roster_df)} players")
+            print(f"ok {len(roster_df)} players")
             
         except Exception as e:
             failed_teams += 1
-            print(f"❌ Error: {str(e)}")
+            print(f"error: {str(e)}")
             empty_roster = pd.DataFrame({
                 'team_id': [team_id],
                 'team_abbreviation': [team_abbr],
                 'team_name': [team_name],
                 'season': [season],
-                'PLAYER': ['Roster not available'],
+                'PLAYER': ['roster not available'],
                 'PLAYER_ID': [0],
                 'NUM': [''],
                 'POSITION': [''],
@@ -72,55 +69,55 @@ def get_current_season_rosters(season):
         combined_rosters.to_csv(file_path, index=False)
         
         print("\n" + "=" * 40)
-        print("📊 ROSTER COLLECTION SUMMARY")
+        print("roster collection summary")
         print("=" * 40)
-        print(f"✅ Successful teams: {successful_teams}")
-        print(f"❌ Failed teams: {failed_teams}")
-        print(f"👥 Total players: {len(combined_rosters)}")
-        print(f"💾 Saved to: {file_path}")
+        print(f"successful teams: {successful_teams}")
+        print(f"failed teams: {failed_teams}")
+        print(f"total players: {len(combined_rosters)}")
+        print(f"saved to: {file_path}")
         
-        teams_with_data = combined_rosters[combined_rosters['PLAYER'] != 'Roster not available']['team_abbreviation'].unique()
-        print(f"🏀 Teams with roster data: {', '.join(teams_with_data[:10])}{'...' if len(teams_with_data) > 10 else ''}")
+        teams_with_data = combined_rosters[combined_rosters['PLAYER'] != 'roster not available']['team_abbreviation'].unique()
+        print(f"teams with data: {', '.join(teams_with_data[:10])}{'...' if len(teams_with_data) > 10 else ''}")
         
         return combined_rosters
     else:
-        print("❌ No roster data was collected")
+        print("no roster data collected")
         return pd.DataFrame()
 
 def display_roster_preview(rosters_df):
     if rosters_df.empty:
-        print("❌ No data to display")
+        print("no data to display")
         return
     
     print("\n" + "=" * 50)
-    print("📋 ROSTER DATA PREVIEW")
+    print("roster data preview")
     print("=" * 50)
     
     sample_teams = rosters_df['team_abbreviation'].unique()[:3]
     
     for team in sample_teams:
         team_players = rosters_df[rosters_df['team_abbreviation'] == team]
-        if len(team_players) > 1:  # Exclude placeholder rows
+        if len(team_players) > 1:
             print(f"\n{team}:")
             for _, player in team_players.head(3).iterrows():
-                if player['PLAYER'] != 'Roster not available':
+                if player['PLAYER'] != 'roster not available':
                     print(f"  • {player['PLAYER']} ({player['POSITION']}) - #{player['NUM']}")
 
 def main():
     try:
-        season = input("Enter the season you want to fetch rosters for (must be in format YYYY-YY): ")
+        season = input("enter season (format YYYY-YY): ")
         rosters = get_current_season_rosters(season)
         
         display_roster_preview(rosters)
         
-        print("\n🎯 NEXT STEPS:")
-        print(f"1. Review team_rosters_{season}.csv for accuracy")
-        print("2. Update with rookie projections when available")
-        print("3. Use this data for team strength calculations")
+        print("\nnext steps:")
+        print(f"1. review team_rosters_{season}.csv")
+        print("2. update with rookie projections when available")
+        print("3. use for team strength calculations")
         
     except Exception as e:
-        print(f"❌ Fatal error: {str(e)}")
-        print("💡 Make sure you have nba_api installed: pip install nba_api")
+        print(f"error: {str(e)}")
+        print("make sure nba_api is installed: pip install nba_api")
 
 if __name__ == "__main__":
     main()

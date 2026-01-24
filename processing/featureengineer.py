@@ -1,10 +1,9 @@
-
 import pandas as pd
 import numpy as np
 from datetime import datetime, timedelta
 import os
 
-class NBAFeatureEngineer:
+class feature_engineer:
     def __init__(self, include_live=True):
         self.data_path = '../data'
         self.games_df = None
@@ -12,24 +11,20 @@ class NBAFeatureEngineer:
         self.all_boxscores = None
         
     def load_data(self):
-        """Load all necessary data files"""
-        print(" Loading data files...")
+        print("loading data files...")
         
-     
         games_path = f'{self.data_path}/historical/Games.csv'
         if os.path.exists(games_path):
             self.games_df = pd.read_csv(games_path, dtype={
                 'gameSubLabel': 'str', 'gameLabel': 'str'})
             self.games_df['gameDate'] = pd.to_datetime(self.games_df['gameDate'], format='ISO8601', utc=True)
-            print(f"   ✅ Games.csv: {len(self.games_df)} games")
+            print(f"   games.csv: {len(self.games_df)} games")
         else:
-            raise FileNotFoundError(f"Games.csv not found at {games_path}")
+            raise FileNotFoundError(f"games.csv not found at {games_path}")
         
-      
         all_boxscore_dfs = []
         
-     
-        print("\nLoading historical boxscores...")
+        print("\nloading historical boxscores...")
         historical_path = f'{self.data_path}/historical'
         
         if os.path.exists(historical_path):
@@ -41,15 +36,14 @@ class NBAFeatureEngineer:
                     try:
                         df = pd.read_csv(file_path)
                         all_boxscore_dfs.append(df)
-                        print(f"   ✅ {season}: {len(df)} records")
+                        print(f"   {season}: {len(df)} records")
                     except Exception as e:
-                        print(f"   ⚠️  Error loading {filename}: {e}")
+                        print(f"   error loading {filename}: {e}")
         else:
-            print(f"    Historical folder not found: {historical_path}")
+            print(f"    historical folder not found: {historical_path}")
         
-
         if self.include_live:
-            print("\nLoading live boxscores...")
+            print("\nloading live boxscores...")
             live_path = f'{self.data_path}/live'
             
             if os.path.exists(live_path):
@@ -61,21 +55,19 @@ class NBAFeatureEngineer:
                         try:
                             df = pd.read_csv(file_path)
                             all_boxscore_dfs.append(df)
-                            print(f"   ✅ {season}: {len(df)} records")
+                            print(f"   {season}: {len(df)} records")
                         except Exception as e:
-                            print(f"   ⚠️  Error loading {filename}: {e}")
+                            print(f"   error loading {filename}: {e}")
             else:
-                print(f"   ⚠️  Live folder not found: {live_path}")
+                print(f"   live folder not found: {live_path}")
         
-
         if all_boxscore_dfs:
             self.all_boxscores = pd.concat(all_boxscore_dfs, ignore_index=True)
-            print(f"\n   ✅ TOTAL: Combined {len(all_boxscore_dfs)} files with {len(self.all_boxscores)} total records")
+            print(f"\n   total: combined {len(all_boxscore_dfs)} files with {len(self.all_boxscores)} records")
         else:
-            raise ValueError("No boxscore data available - no files found in historical or live folders")
+            raise ValueError("no boxscore data found")
     
     def calculate_game_rating(self, stats):
-  
         rating = (
             stats['PTS'] +
             0.4 * stats['FGM'] -
@@ -92,13 +84,8 @@ class NBAFeatureEngineer:
         return rating
     
     def aggregate_team_game_stats(self, boxscores_df):
-        """
-        Aggregate player-level stats to team-game level
-        Returns: DataFrame with one row per team per game
-        """
-        print("\n📊 Aggregating player stats to team level...")
+        print("\naggregating player stats to team level...")
         
-   
         team_stats = boxscores_df.groupby(['GAME_ID', 'TEAM_ID']).agg({
             'PTS': 'sum',
             'FGM': 'sum',
@@ -126,14 +113,14 @@ class NBAFeatureEngineer:
         
         team_stats['GAME_RATING'] = self.calculate_game_rating(team_stats)
         
-        print(f"   ✅ Aggregated to {len(team_stats)} team-game records")
+        print(f"   aggregated to {len(team_stats)} team-game records")
         
         return team_stats
     
     def merge_with_game_info(self, team_stats):
-        print("\n🔗 Merging with game metadata...")
+        print("\nmerging with game metadata...")
         games_cols = self.games_df.columns.tolist()
-        print(f"   Games.csv columns: {games_cols[:5]}")
+        print(f"   games.csv columns: {games_cols[:5]}")
 
         game_id_col = 'gameId'
         home_team_col = 'hometeamId'
@@ -153,19 +140,16 @@ class NBAFeatureEngineer:
         
         merged = merged.sort_values('gameDate')
         
-        print(f"   ✅ Merged {len(merged)} records with game info")
-        print(f"   Date range: {merged['gameDate'].min()} to {merged['gameDate'].max()}")
+        print(f"   merged {len(merged)} records")
+        print(f"   date range: {merged['gameDate'].min()} to {merged['gameDate'].max()}")
         
         return merged
     
     def calculate_rolling_stats(self, team_games, windows=[5, 10]):
-
-        print("\n📈 Calculating rolling averages...")
+        print("\ncalculating rolling averages...")
         
-
         team_games = team_games[team_games['gameDate'].notna()].copy()
         
-
         rolling_stats = ['PTS', 'REB', 'AST', 'STL', 'BLK', 'TO', 'FG_PCT', 
                         'FG3_PCT', 'FT_PCT', 'EFG_PCT', 'TS_PCT', 'GAME_RATING']
         
@@ -182,20 +166,18 @@ class NBAFeatureEngineer:
                         min_periods=1
                     ).mean().shift(1)
             
-           
             for stat in rolling_stats:
                 team_data[f'{stat}_SEASON'] = team_data[stat].expanding().mean()
             
             all_teams.append(team_data)
         
         result = pd.concat(all_teams, ignore_index=True)
-        print(f"   ✅ Calculated rolling stats for {len(result)} records")
+        print(f"   calculated rolling stats for {len(result)} records")
         
         return result
     
     def calculate_rest_days(self, team_games):
-
-        print("\n😴 Calculating rest days...")
+        print("\ncalculating rest days...")
         team_games = team_games[team_games['gameDate'].notna()].copy()
         
         all_teams = []
@@ -203,7 +185,6 @@ class NBAFeatureEngineer:
         for team_id, team_data in team_games.groupby('TEAM_ID'):
             team_data = team_data.sort_values('gameDate').copy()
             
-
             team_data['days_rest'] = team_data['gameDate'].diff().dt.days
             
             team_data['days_rest'] = team_data['days_rest'].fillna(3)
@@ -213,12 +194,12 @@ class NBAFeatureEngineer:
             all_teams.append(team_data)
         
         result = pd.concat(all_teams, ignore_index=True)
-        print(f"   ✅ Calculated rest days")
+        print(f"   calculated rest days")
         
         return result
     
     def create_matchup_features(self, team_games):
-        print("\n⚔️  Creating matchup features...")
+        print("\ncreating matchup features...")
         
         games_list = []
         
@@ -245,7 +226,6 @@ class NBAFeatureEngineer:
                 if col.endswith(('_L5', '_L10', '_SEASON')):
                     matchup[f'home_{col}'] = home_row[col]
             
-
             if 'days_rest' in home_row.index:
                 matchup['home_days_rest'] = home_row['days_rest']
             if 'is_back_to_back' in home_row.index:
@@ -255,7 +235,6 @@ class NBAFeatureEngineer:
                 if col.endswith(('_L5', '_L10', '_SEASON')):
                     matchup[f'away_{col}'] = away_row[col]
             
-    
             if 'days_rest' in away_row.index:
                 matchup['away_days_rest'] = away_row['days_rest']
             if 'is_back_to_back' in away_row.index:
@@ -276,14 +255,13 @@ class NBAFeatureEngineer:
             games_list.append(matchup)
         
         result = pd.DataFrame(games_list)
-        print(f"   ✅ Created {len(result)} matchup records")
+        print(f"   created {len(result)} matchup records")
         
         return result
     
     def prepare_features(self, for_prediction=False):
-    
         print("=" * 60)
-        print("🏀 NBA FEATURE PREPARATION FOR XGBOOST")
+        print("nba feature preparation")
         print("=" * 60)
         
         self.load_data()
@@ -296,7 +274,7 @@ class NBAFeatureEngineer:
         team_stats = self.calculate_rest_days(team_stats)
         
         features_df = self.create_matchup_features(team_stats)
-        print("\n🔧 Handling missing values...")
+        print("\nhandling missing values...")
         numeric_cols = features_df.select_dtypes(include=[np.number]).columns
         features_df[numeric_cols] = features_df[numeric_cols].fillna(0)
 
@@ -305,41 +283,42 @@ class NBAFeatureEngineer:
         features_df.to_csv(output_path, index=False)
         
         print("\n" + "=" * 60)
-        print("✅ FEATURE PREPARATION COMPLETE")
+        print("feature preparation complete")
         print("=" * 60)
-        print(f"📊 Final dataset shape: {features_df.shape}")
-        print(f"📁 Saved to: {output_path}")
-        print(f"\nFeature columns: {len([col for col in features_df.columns if col.startswith(('home_', 'away_', 'diff_'))])}")
-        print(f"Target variable: home_win, point_differential")
+        print(f"final dataset shape: {features_df.shape}")
+        print(f"saved to: {output_path}")
+        print(f"\nfeature columns: {len([col for col in features_df.columns if col.startswith(('home_', 'away_', 'diff_'))])}")
+        print(f"target variable: home_win, point_differential")
         
         if 'game_date' in features_df.columns and not features_df['game_date'].isna().all():
-            print(f"Date range: {features_df['game_date'].min()} to {features_df['game_date'].max()}")
+            print(f"date range: {features_df['game_date'].min()} to {features_df['game_date'].max()}")
         
         return features_df
 
 def main():
     import argparse
     
-    parser = argparse.ArgumentParser(description='Prepare NBA features for XGBoost')
+    parser = argparse.ArgumentParser(description='prepare nba features')
     parser.add_argument('--include-live', action='store_true', default=True,
-                       help='Include live season data (default: True)')
+                       help='include live season data (default: True)')
     parser.add_argument('--no-live', dest='include_live', action='store_false',
-                       help='Exclude live season data')
+                       help='exclude live season data')
     
     args = parser.parse_args()
     
-    engineer = NBAFeatureEngineer(include_live=args.include_live)
+    engineer = feature_engineer(include_live=args.include_live)
     
-    print(f"\n🔧 Configuration:")
-    print(f"   Include live data: {args.include_live}")
+    print(f"\nconfiguration:")
+    print(f"   include live data: {args.include_live}")
     
     features = engineer.prepare_features()
     
-    print("\n📋 Sample of prepared features:")
+    print("\nsample of prepared features:")
     print(features[['game_id', 'game_date', 'home_team_id', 'away_team_id', 'home_PTS_L5', 'away_PTS_L5']].head())
     
-    print("\n📈 Feature summary:")
+    print("\nfeature summary:")
     print(features.describe())
     print(features[features.home_days_rest>10])
+
 if __name__ == "__main__":
     main()

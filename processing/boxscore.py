@@ -8,7 +8,7 @@ import json
 from datetime import datetime
 
 
-class NBABoxscoreFetcher:
+class boxscore_fetcher:
     def __init__(self, season, start_date=None):
         self.season = season
         self.current_season = self.get_current_season()
@@ -27,7 +27,7 @@ class NBABoxscoreFetcher:
     def get_current_season(self):
         today = datetime.today()
         year = today.year
-        if today.month >= 10:  # season starts in October
+        if today.month >= 10:
             start_year = year
             end_year = (year + 1) % 100
         else:
@@ -36,21 +36,19 @@ class NBABoxscoreFetcher:
         return f"{start_year}-{end_year:02d}"
 
     def load_progress(self):
-        """Load previous progress if exists"""
         if os.path.exists(self.progress_file):
             with open(self.progress_file, 'r') as f:
                 data = json.load(f)
                 self.games_processed = set(data.get('games_processed', []))
-            print(f"Loaded progress: {len(self.games_processed)} games already processed")
+            print(f"loaded progress: {len(self.games_processed)} games already done")
         else:
-            print("Starting fresh - no previous progress found")
+            print("starting fresh")
 
     def save_progress(self):
         with open(self.progress_file, 'w') as f:
             json.dump({'games_processed': list(self.games_processed)}, f)
 
     def check_completion_status(self):
-
         if not os.path.exists(self.output_file):
             return 'fetch', 0, 0
 
@@ -60,19 +58,19 @@ class NBABoxscoreFetcher:
         games = self.get_all_games()
         total_games = len(games)
 
-        print(f"\nStatus check:")
-        print(f"  Games in CSV: {unique_games_in_csv}")
-        print(f"  Total games in season: {total_games}")
+        print(f"\nstatus check:")
+        print(f"  games in csv: {unique_games_in_csv}")
+        print(f"  total games: {total_games}")
 
         if unique_games_in_csv >= total_games:
-            print(f"  ✓ All games already fetched")
+            print(f"  all games already fetched")
             return 'complete', unique_games_in_csv, total_games
         else:
-            print(f"  → Need to fetch {total_games - unique_games_in_csv} more games")
+            print(f"  need to fetch {total_games - unique_games_in_csv} more")
             return 'fetch', unique_games_in_csv, total_games
 
     def get_all_games(self):
-        print(f"Fetching all games for season {self.season}...")
+        print(f"fetching all games for {self.season}...")
         if self.is_live:
             return self.get_live_games_from_csv()
         else:
@@ -87,46 +85,41 @@ class NBABoxscoreFetcher:
         games = gamefinder.get_data_frames()[0]
         games = games.drop_duplicates(subset=['GAME_ID'], keep='first')
         games = games.sort_values('GAME_DATE')
-        print(f"Found {len(games)} games for season {self.season}")
+        print(f"found {len(games)} games")
         return games
 
     def get_live_games_from_csv(self):
-        print("Reading games from nba_schedule_current_season.csv for live season...")
+        print("reading games from schedule csv for live season...")
         
         if not os.path.exists(self.schedule_csv_path):
-            print(f"Schedule CSV not found at {self.schedule_csv_path}")
+            print(f"schedule csv not found")
             return pd.DataFrame(columns=['GAME_ID', 'GAME_DATE'])
-        
 
         schedule_df = pd.read_csv(self.schedule_csv_path)
-        
 
         if 'game_id' not in schedule_df.columns:
-            print("'game_id' column not found in schedule CSV")
+            print("game_id column not found")
             return pd.DataFrame(columns=['GAME_ID', 'GAME_DATE'])
 
         if 'date' in schedule_df.columns:
             schedule_df['GAME_DATE'] = pd.to_datetime(schedule_df['date'])
         else:
-            print(" 'date' column not found in schedule CSV")
+            print("date column not found")
             return pd.DataFrame(columns=['GAME_ID', 'GAME_DATE'])
-        
 
         schedule_df['GAME_ID'] = schedule_df['game_id'].astype(str)
-        
 
         if self.start_date:
             schedule_df = schedule_df[schedule_df['GAME_DATE'] >= self.start_date]
-            print(f"Filtering games from {self.start_date.strftime('%m/%d/%Y')} onwards...")
+            print(f"filtering from {self.start_date.strftime('%m/%d/%Y')}...")
 
         schedule_df = schedule_df.sort_values('GAME_DATE')
         
-        print(f"Found {len(schedule_df)} games for season {self.season}")
+        print(f"found {len(schedule_df)} games")
         
         return schedule_df[['GAME_ID', 'GAME_DATE']]
 
     def fetch_boxscore(self, game_id):
-
         if self.is_live:
             return self.fetch_live_boxscore(game_id)
         else:
@@ -141,11 +134,11 @@ class NBABoxscoreFetcher:
                 player_stats = boxscore_data.player_stats.get_data_frame()
                 return player_stats
             except Exception as e:
-                print(f"\n  Attempt {attempt + 1}/{max_retries} failed for game {game_id}: {str(e)}")
+                print(f"\n  attempt {attempt + 1}/{max_retries} failed for {game_id}: {str(e)}")
                 if attempt < max_retries - 1:
                     time.sleep(5)
                 else:
-                    print(f"  ⚠️  All retries exhausted for game {game_id}")
+                    print(f"  all retries exhausted for {game_id}")
                     return None
         return None
 
@@ -155,18 +148,13 @@ class NBABoxscoreFetcher:
             try:
                 time.sleep(0.6)
                 
-                # Use live API boxscore endpoint
                 box = boxscore.BoxScore(game_id="00" + game_id)
-                # Get home and away team stats
                 home_stats = box.home_team.get_dict()
                 away_stats = box.away_team.get_dict()
                 
-                # Parse player stats from both teams
                 player_stats_list = []
                 
-                # Process home team players
                 home_team_id = home_stats.get('teamId')
-                
                 home_team_abbr = home_stats.get('teamTricode', 'UNK')
                 
                 for player in home_stats['players']:
@@ -176,7 +164,6 @@ class NBABoxscoreFetcher:
                     if player_stat:
                         player_stats_list.append(player_stat)
                 
-                # Process away team players
                 away_team_id = away_stats.get('teamId')
                 away_team_abbr = away_stats.get('teamTricode', 'UNK')
                 
@@ -191,15 +178,15 @@ class NBABoxscoreFetcher:
                     df = pd.DataFrame(player_stats_list)
                     return df
                 else:
-                    print(f"  ⚠️  No player stats found for game {game_id}")
+                    print(f"  no player stats found for {game_id}")
                     return None
                     
             except Exception as e:
-                print(f"\n  Attempt {attempt + 1}/{max_retries} failed for game {game_id}: {str(e)}")
+                print(f"\n  attempt {attempt + 1}/{max_retries} failed for {game_id}: {str(e)}")
                 if attempt < max_retries - 1:
                     time.sleep(5)
                 else:
-                    print(f"  ⚠️  All retries exhausted for game {game_id}")
+                    print(f"  all retries exhausted for {game_id}")
                     return None
         return None
 
@@ -245,17 +232,15 @@ class NBABoxscoreFetcher:
             return player_stats
             
         except Exception as e:
-            print(f"    Error parsing player stats: {e}")
+            print(f"    error parsing player stats: {e}")
             return None
 
     def parse_minutes(self, minutes_str):
         try:
             if not minutes_str or minutes_str == 'PT00M':
                 return 0.0
-            
 
             minutes_str = minutes_str.replace('PT', '')
-            
 
             minutes = 0
             seconds = 0
@@ -271,27 +256,27 @@ class NBABoxscoreFetcher:
             return round(minutes + seconds / 60, 1)
             
         except Exception as e:
-            print(f"    Error parsing minutes '{minutes_str}': {e}")
+            print(f"    error parsing minutes '{minutes_str}': {e}")
             return 0.0
 
     def fetch_all_boxscores(self):
         games = self.get_all_games()
         
         if games.empty:
-            print("❌ No games found to process")
+            print("no games found")
             return False
         
         games_to_process = games[~games['GAME_ID'].isin(self.games_processed)]
 
-        print(f"\nProcessing {len(games_to_process)} remaining games...")
-        print(f"Already completed: {len(self.games_processed)} games\n")
+        print(f"\nprocessing {len(games_to_process)} remaining games...")
+        print(f"already done: {len(self.games_processed)} games\n")
 
         all_boxscores = []
 
         if os.path.exists(self.output_file):
             existing_data = pd.read_csv(self.output_file)
             all_boxscores.append(existing_data)
-            print(f"Loaded {len(existing_data)} existing records from {self.output_file}\n")
+            print(f"loaded {len(existing_data)} existing records\n")
 
         failed_games = []
 
@@ -299,55 +284,53 @@ class NBABoxscoreFetcher:
             game_id = game['GAME_ID']
             game_date = game['GAME_DATE']
 
-            print(f"[{idx}/{len(games_to_process)}] Fetching {game_id} ({game_date})...", end='')
+            print(f"[{idx}/{len(games_to_process)}] fetching {game_id} ({game_date})...", end='')
 
             boxscore_df = self.fetch_boxscore(game_id)
 
             if boxscore_df is not None and not boxscore_df.empty:
                 all_boxscores.append(boxscore_df)
                 self.games_processed.add(game_id)
-                print(f" ✓ ({len(boxscore_df)} players)")
+                print(f" ok ({len(boxscore_df)} players)")
 
                 if idx % 10 == 0:
                     self.save_intermediate_results(all_boxscores)
-                    print(f"  → Saved checkpoint at {idx} games")
+                    print(f"  saved checkpoint at {idx} games")
             else:
-                print(f" ✗ FAILED")
+                print(f" failed")
                 failed_games.append(game_id)
                 
-                # Reset consecutive failures if we had a success
                 if boxscore_df is not None:
                     failed_games = []
                 
                 if len(failed_games) >= 5:
                     recent_failures = failed_games[-5:]
-                    print(f"\n⚠️  5 consecutive failures detected. Stopping.")
-                    print(f"Failed games: {recent_failures}")
+                    print(f"\n5 consecutive failures. stopping.")
+                    print(f"failed games: {recent_failures}")
                     self.save_intermediate_results(all_boxscores)
-                    print(f"\nStopped at game {idx}/{len(games_to_process)}")
-                    print(f"Progress saved. Run the script again to continue from here.")
+                    print(f"\nstopped at game {idx}/{len(games_to_process)}")
+                    print(f"run again to continue")
                     return False
 
         self.save_intermediate_results(all_boxscores)
 
         if failed_games:
-            print(f"\n⚠️  Completed with {len(failed_games)} failed games:")
+            print(f"\ncompleted with {len(failed_games)} failed games:")
             for game_id in failed_games[:10]:
                 print(f"  - {game_id}")
             if len(failed_games) > 10:
                 print(f"  ... and {len(failed_games) - 10} more")
 
-        print(f"\n✓ Processed {len(games_to_process) - len(failed_games)}/{len(games_to_process)} games!")
-        print(f"Data saved to {self.output_file}")
+        print(f"\nprocessed {len(games_to_process) - len(failed_games)}/{len(games_to_process)} games")
+        print(f"saved to {self.output_file}")
 
         if os.path.exists(self.progress_file):
             os.remove(self.progress_file)
-            print(f"Removed progress file - fetch completed!")
+            print(f"removed progress file")
 
         return True
 
     def save_intermediate_results(self, boxscore_list):
-        """Save current results and progress"""
         if boxscore_list:
             df = pd.concat(boxscore_list, ignore_index=True)
             df.to_csv(self.output_file, index=False)
@@ -356,58 +339,58 @@ class NBABoxscoreFetcher:
 
 def main():
     print("=" * 60)
-    print("NBA Boxscore Fetcher with Live Mode and Auto-Recovery")
+    print("nba boxscore fetcher")
     print("=" * 60)
 
-    season = input("\nEnter season (e.g., 2023-24 or 2025-26): ").strip()
+    season = input("\nenter season (e.g., 2023-24): ").strip()
     if not season:
-        print("Invalid season format!")
+        print("invalid season")
         return
     
     start_date = None
-    fetcher_temp = NBABoxscoreFetcher(season)
+    fetcher_temp = boxscore_fetcher(season)
     if fetcher_temp.is_live:
-        start_date_input = input("Enter start date (MM/DD/YYYY) or press Enter for all games: ").strip()
+        start_date_input = input("enter start date (MM/DD/YYYY) or press enter for all: ").strip()
         if start_date_input:
             try:
                 start_date = start_date_input
-                print(f"Will fetch games from {start_date} onwards")
+                print(f"will fetch from {start_date}")
             except:
-                print("Invalid date format, fetching all games")
+                print("invalid date, fetching all")
     
-    fetcher = NBABoxscoreFetcher(season, start_date=start_date)
+    fetcher = boxscore_fetcher(season, start_date=start_date)
 
     if fetcher.is_live:
-        print(f"\n🔴 LIVE MODE: Detected current season ({season})")
-        print(f"   → Using live NBA API (boxscore endpoint)")
-        print(f"   → Reading game IDs from nba_schedule_current_season.csv")
+        print(f"\nlive mode: current season ({season})")
+        print(f"   using live nba api")
+        print(f"   reading from schedule csv")
         if start_date:
-            print(f"   → Filtering games from {start_date} onwards")
-        print(f"   → Output: ../data/live/nba_boxscores_{season}.csv\n")
+            print(f"   from {start_date} onwards")
+        print(f"   output: ../data/live/nba_boxscores_{season}.csv\n")
     else:
-        print(f"\n📚 HISTORICAL MODE: Detected past season ({season})")
-        print(f"   → Using standard NBA stats API")
-        print(f"   → Output: ../data/historical/nba_boxscores_{season}.csv\n")
+        print(f"\nhistorical mode: past season ({season})")
+        print(f"   using standard nba stats api")
+        print(f"   output: ../data/historical/nba_boxscores_{season}.csv\n")
 
     try:
         status, games_in_csv, total_games = fetcher.check_completion_status()
 
         if status == 'complete':
-            print(f"\n✓ All work already completed for season {season}!")
-            print(f"  - All {total_games} games fetched")
-            print(f"\nNothing to do. Data file: {fetcher.output_file}")
+            print(f"\nall done for {season}")
+            print(f"  - all {total_games} games fetched")
+            print(f"\nfile: {fetcher.output_file}")
             return
 
-        print(f"\nStarting fetch for season {season}...")
-        print("This may take a while. The script will auto-save progress.\n")
+        print(f"\nstarting fetch for {season}...")
+        print("this might take a while\n")
         completed = fetcher.fetch_all_boxscores()
 
     except KeyboardInterrupt:
-        print("\n\nInterrupted by user. Progress saved.")
-        print("Run the script again to continue from where you left off.")
+        print("\n\ninterrupted. progress saved.")
+        print("run again to continue")
     except Exception as e:
-        print(f"\n\nUnexpected error: {str(e)}")
-        print("Progress saved. Run again to continue.")
+        print(f"\n\nerror: {str(e)}")
+        print("progress saved")
         import traceback
         traceback.print_exc()
 

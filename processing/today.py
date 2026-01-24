@@ -7,43 +7,43 @@ import sys
 script_dir = os.path.dirname(os.path.abspath(__file__))
 if script_dir not in sys.path:
     sys.path.insert(0, script_dir)
-from featureengineer import NBAFeatureEngineer
+from featureengineer import feature_engineer
 
-class TodaysGamePreparation:
+class todays_game_prep:
     def __init__(self, target_date=None):
         self.target_date = pd.to_datetime(target_date) if target_date else pd.Timestamp.now()
-        self.engineer = NBAFeatureEngineer()
+        self.engineer = feature_engineer()
         self.schedule_path = '../data/current/nba_schedule_current_season.csv'
         
     def get_todays_games(self):
-        print(f" Finding games for {self.target_date.date()}...")
+        print(f"finding games for {self.target_date.date()}...")
         
         if not os.path.exists(self.schedule_path):
-            raise FileNotFoundError(f"Schedule not found at {self.schedule_path}")
+            raise FileNotFoundError(f"schedule not found at {self.schedule_path}")
         
         schedule = pd.read_csv(self.schedule_path)
         schedule['date'] = pd.to_datetime(schedule['date'], utc=True)
         
         todays_games = schedule[schedule['date'].dt.date == self.target_date.date()]
         
-        print(f"   Found {len(todays_games)} games scheduled for today")
+        print(f"   found {len(todays_games)} games for today")
         
         if len(todays_games) == 0:
-            print(f"    No games scheduled for {self.target_date.date()}")
+            print(f"    no games for {self.target_date.date()}")
             return pd.DataFrame()
         
         return todays_games
     
     def prepare_todays_features(self):
         print("=" * 60)
-        print(" PREPARING TODAY'S GAMES FOR PREDICTION")
+        print("preparing today's games for prediction")
         print("=" * 60)
         
         todays_schedule = self.get_todays_games()
         
         if todays_schedule.empty:
             return None
-        print("\n Loading historical data and calculating team stats...")
+        print("\nloading historical data and calculating team stats...")
         self.engineer.load_data()
         
         team_stats = self.engineer.aggregate_team_game_stats(self.engineer.all_boxscores)
@@ -51,9 +51,9 @@ class TodaysGamePreparation:
         team_stats = self.engineer.calculate_rolling_stats(team_stats, windows=[5, 10])
         team_stats = self.engineer.calculate_rest_days(team_stats)
         
-        print(f"    Calculated stats for {len(team_stats['TEAM_ID'].unique())} teams")
+        print(f"    calculated stats for {len(team_stats['TEAM_ID'].unique())} teams")
         
-        print(f"\n Creating features for {len(todays_schedule)} games...")
+        print(f"\ncreating features for {len(todays_schedule)} games...")
         
         todays_features = []
         
@@ -70,7 +70,6 @@ class TodaysGamePreparation:
             else:
                 game_date = pd.to_datetime(game_date, utc=True)
             
-
             home_recent = team_stats[
                 (team_stats['TEAM_ID'] == home_team_id) & 
                 (team_stats['gameDate'] < game_date)
@@ -82,7 +81,7 @@ class TodaysGamePreparation:
             ].sort_values('gameDate').tail(1)
             
             if home_recent.empty or away_recent.empty:
-                print(f"    Skipping game {game_id} - insufficient data")
+                print(f"    skipping game {game_id} - not enough data")
                 continue
             
             home_row = home_recent.iloc[0]
@@ -95,7 +94,6 @@ class TodaysGamePreparation:
                 'away_team_id': away_team_id,
             }
             
-    
             for col in home_row.index:
                 if col.endswith(('_L5', '_L10', '_SEASON', 'days_rest', 'is_back_to_back')):
                     features[f'home_{col}'] = home_row[col]
@@ -119,10 +117,10 @@ class TodaysGamePreparation:
                 features[f'diff_{stat}'] = home_val - away_val
             
             todays_features.append(features)
-            print(f"    Prepared features for game {game_id}")
+            print(f"    prepared features for game {game_id}")
         
         if not todays_features:
-            print("    No games could be prepared")
+            print("    no games could be prepared")
             return None
         
         todays_df = pd.DataFrame(todays_features)
@@ -135,11 +133,11 @@ class TodaysGamePreparation:
         todays_df.to_csv(output_path, index=False)
         
         print("\n" + "=" * 60)
-        print(" TODAY'S GAMES PREPARED")
+        print("today's games prepared")
         print("=" * 60)
-        print(f" Prepared {len(todays_df)} games")
-        print(f" Saved to: {output_path}")
-        print(f"\n Next step: Run predictions with:")
+        print(f"prepared {len(todays_df)} games")
+        print(f"saved to: {output_path}")
+        print(f"\nnext step: run predictions with:")
         print(f"   python model1.py --mode predict --predict-file {output_path}")
         
         return todays_df
@@ -147,16 +145,17 @@ class TodaysGamePreparation:
 def main():
     import argparse
     
-    parser = argparse.ArgumentParser(description='Prepare features for today\'s games')
-    parser.add_argument('--date', type=str, help='Date to predict (YYYY-MM-DD), default=today')
+    parser = argparse.ArgumentParser(description='prepare features for todays games')
+    parser.add_argument('--date', type=str, help='date to predict (YYYY-MM-DD), default=today')
     
     args = parser.parse_args()
     
-    prep = TodaysGamePreparation(target_date=args.date)
+    prep = todays_game_prep(target_date=args.date)
     todays_features = prep.prepare_todays_features()
     
     if todays_features is not None:
-        print("\n Games prepared:")
+        print("\ngames prepared:")
         print(todays_features[['game_id', 'home_team_id', 'away_team_id']])
+
 if __name__ == "__main__":
     main()

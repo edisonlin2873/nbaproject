@@ -11,7 +11,7 @@ def get_current_season_schedule():
     base_url = "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json"
     
     try:
-        print("Fetching NBA schedule data...")
+        print("fetching nba schedule data...")
         headers = {
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
             'Accept': 'application/json, text/plain, */*',
@@ -29,7 +29,7 @@ def get_current_season_schedule():
         league_schedule = data.get('leagueSchedule', {})
         game_dates = league_schedule.get('gameDates', [])
         
-        print(f"Found {len(game_dates)} game dates")
+        print(f"found {len(game_dates)} game dates")
         
         for game_date in game_dates:
             date_str = game_date.get('gameDate', '')
@@ -58,7 +58,7 @@ def get_current_season_schedule():
                 }
                 games.append(game_info)
         
-        print(f"Total games found: {len(games)}")
+        print(f"total games: {len(games)}")
         
         df = pd.DataFrame(games)
         
@@ -66,41 +66,41 @@ def get_current_season_schedule():
         
         csv_filename = os.path.join(data_dir, f'nba_schedule_current_season.csv')
         df.to_csv(csv_filename, index=False)
-        print(f"Schedule saved to: {csv_filename}")
+        print(f"saved to: {csv_filename}")
         
         json_filename = os.path.join(data_dir, f'nba_schedule_current_season.json')
         with open(json_filename, 'w', encoding='utf-8') as f:
             json.dump(games, f, indent=2, ensure_ascii=False)
-        print(f"Schedule saved to: {json_filename}")
+        print(f"saved to: {json_filename}")
         
         raw_filename = os.path.join(data_dir, f'nba_schedule_raw_{timestamp}.json')
         with open(raw_filename, 'w', encoding='utf-8') as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
-        print(f"Raw data saved to: {raw_filename}")
-        print(f"\nSchedule Summary:")
-        print(f"Games scheduled: {len(df)}")
-        print(f"Date range: {df['date'].min()} to {df['date'].max()}")
+        print(f"raw data saved to: {raw_filename}")
+        print(f"\nschedule summary:")
+        print(f"games scheduled: {len(df)}")
+        print(f"date range: {df['date'].min()} to {df['date'].max()}")
         
         status_counts = df['game_status_text'].value_counts()
-        print(f"\nGame status:")
+        print(f"\ngame status:")
         for status, count in status_counts.items():
             print(f"  {status}: {count}")
             
         return df
         
     except requests.exceptions.RequestException as e:
-        print(f"Error fetching data: {e}")
+        print(f"error fetching data: {e}")
         return None
     except json.JSONDecodeError as e:
-        print(f"Error parsing JSON: {e}")
+        print(f"error parsing json: {e}")
         return None
     except Exception as e:
-        print(f"Unexpected error: {e}")
+        print(f"unexpected error: {e}")
         return None
 
 def get_schedule_alternative():
     try:
-        print("Trying alternative API endpoint...")
+        print("trying alternative api...")
         
         url = "https://data.nba.com/data/10s/v2015/json/mobile_teams/nba/2023/league/00_full_schedule.json"
         
@@ -143,27 +143,27 @@ def get_schedule_alternative():
         
         alt_filename = os.path.join(data_dir, 'nba_schedule_alternative.csv')
         df.to_csv(alt_filename, index=False)
-        print(f"Alternative schedule saved to: {alt_filename}")
+        print(f"alternative schedule saved to: {alt_filename}")
         
         return df
         
     except Exception as e:
-        print(f"Alternative method also failed: {e}")
+        print(f"alternative method failed: {e}")
         return None
 
 if __name__ == "__main__":
-    print("NBA Current Season Schedule Fetcher")
+    print("nba current season schedule fetcher")
     print("=" * 50)
     
     schedule_df = get_current_season_schedule()
     
     if schedule_df is None or schedule_df.empty:
-        print("\nMain method failed, trying alternative...")
+        print("\nmain method failed, trying alternative...")
         schedule_df = get_schedule_alternative()
     
     if schedule_df is not None and not schedule_df.empty:
-        print(f"\nSuccess! Schedule data has been saved to ../data/current/")
-        print(f"Sample of the schedule:")
+        print(f"\nsuccess! saved to ../data/current/")
+        print(f"sample:")
         print(schedule_df[['date', 'away_team_abbr', 'home_team_abbr', 'game_status_text']].head(10))
     else:
-        print("\nFailed to retrieve schedule data from all sources")
+        print("\nfailed to retrieve schedule")
